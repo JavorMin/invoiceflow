@@ -4,7 +4,7 @@ import Review from "./Review";
 import { Icon, LOGO } from "./icons";
 
 export const STATUS_STYLE: Record<Status, string> = {
-  queued: "bg-slate-200 text-slate-700", extracting: "bg-sky-100 text-sky-800",
+  queued: "bg-slate-200 text-slate-700", extracting: "bg-brand-100 text-brand-800",
   auto_approved: "bg-emerald-100 text-emerald-800", approved: "bg-emerald-200 text-emerald-900",
   needs_review: "bg-amber-100 text-amber-900", rejected: "bg-rose-100 text-rose-800", failed: "bg-rose-200 text-rose-900",
 };
@@ -49,19 +49,19 @@ export default function App() {
           Set ANTHROPIC_API_KEY (or run ant auth login) to use the model.
         </div>
       )}
-      <header className="flex items-center gap-6 border-b border-slate-200 bg-white px-6 py-3">
-        <a href="#/" className="flex items-center gap-2 text-lg font-bold"><img src={LOGO} alt="" className="size-7" />invoiceflow</a>
+      <header className="flex items-center gap-6 border-b-4 border-brand-500 bg-slate-900 px-6 py-3 text-white">
+        <a href="#/" className="flex items-center gap-2 font-display text-lg font-bold"><img src={LOGO} alt="" className="size-7" />invoiceflow</a>
         <nav className="flex gap-4 text-sm">
-          <a href="#/" className={`inline-flex items-center gap-1.5 ${!invoiceId && hash !== "#/metrics" ? "font-semibold" : "text-slate-600"}`}><Icon name="inbox" />Inbox</a>
-          <a href="#/metrics" className={`inline-flex items-center gap-1.5 ${hash === "#/metrics" ? "font-semibold" : "text-slate-600"}`}><Icon name="chart" />Metrics</a>
+          <a href="#/" className={`inline-flex items-center gap-1.5 ${!invoiceId && hash !== "#/metrics" ? "font-semibold text-brand-300" : "text-slate-300 hover:text-white"}`}><Icon name="inbox" />Inbox</a>
+          <a href="#/metrics" className={`inline-flex items-center gap-1.5 ${hash === "#/metrics" ? "font-semibold text-brand-300" : "text-slate-300 hover:text-white"}`}><Icon name="chart" />Metrics</a>
         </nav>
-        <span className="ml-auto text-xs text-slate-500">
+        <span className="ml-auto text-xs text-slate-300">
           {health ? <>model {health.model} · OCR {health.ocr_engine}</> : "backend not reachable"}
         </span>
-        <label className="text-sm text-slate-600">
+        <label className="text-sm text-slate-300">
           Reviewer{" "}
           <input value={actor} onChange={(e) => setActor(e.target.value)} maxLength={64}
-            className="ml-1 w-32 rounded border border-slate-300 px-2 py-0.5" />
+            className="ml-1 w-32 rounded border border-slate-600 bg-slate-800 px-2 text-white py-0.5" />
         </label>
       </header>
       <main className="p-6">
@@ -104,10 +104,10 @@ function Inbox() {
     <div className="space-y-4">
       <div onDragOver={(e) => { e.preventDefault(); setDrag(true); }} onDragLeave={() => setDrag(false)}
         onDrop={(e) => { e.preventDefault(); setDrag(false); upload([...e.dataTransfer.files]); }}
-        className={`rounded-lg border-2 border-dashed p-6 text-center text-sm ${drag ? "border-sky-500 bg-sky-50" : "border-slate-300 bg-white"}`}>
+        className={`rounded-lg border-2 border-dashed p-6 text-center text-sm ${drag ? "border-brand-500 bg-brand-50" : "border-slate-300 bg-white"}`}>
         <Icon name="receipt" className="mx-auto mb-1 block! size-7 text-slate-400" />
         Drop invoices here (PDF, PNG, JPEG) or{" "}
-        <label className="cursor-pointer text-sky-700 underline">
+        <label className="cursor-pointer text-brand-700 underline">
           choose files
           <input type="file" multiple accept=".pdf,.png,.jpg,.jpeg" className="hidden"
             onChange={(e) => { upload([...(e.target.files ?? [])]); e.target.value = ""; }} />
@@ -118,7 +118,7 @@ function Inbox() {
       <div className="flex flex-wrap items-center gap-2 text-sm">
         {FILTERS.map((f) => (
           <button key={f} onClick={() => setFilter(f)}
-            className={`rounded-full border px-3 py-1 ${filter === f ? "border-slate-800 bg-slate-800 text-white" : "border-slate-300 bg-white"}`}>
+            className={`rounded-full border px-3 py-1 ${filter === f ? "border-brand-700 bg-brand-700 text-white" : "border-slate-300 bg-white"}`}>
             {f.replace("_", " ")} {f === "all" ? data?.invoices.length ?? 0 : data?.counts[f] ?? 0}
           </button>
         ))}
@@ -127,8 +127,8 @@ function Inbox() {
           {allReasons.map((r) => <option key={r}>{r}</option>)}
         </select>
         <span className="ml-auto flex gap-3">
-          <a className="inline-flex items-center gap-1.5 text-sky-700 underline" href="/api/export.csv"><Icon name="download" />Export CSV</a>
-          <a className="inline-flex items-center gap-1.5 text-sky-700 underline" href="/api/export.json"><Icon name="download" />Export JSON</a>
+          <a className="inline-flex items-center gap-1.5 text-brand-700 underline" href="/api/export.csv"><Icon name="download" />Export CSV</a>
+          <a className="inline-flex items-center gap-1.5 text-brand-700 underline" href="/api/export.json"><Icon name="download" />Export JSON</a>
         </span>
       </div>
 
@@ -187,7 +187,7 @@ function MetricsPage() {
           {m.per_day.map((d) => (
             <div key={d.day} className="flex items-center gap-2 text-sm">
               <span className="w-24 font-mono text-xs">{d.day}</span>
-              <div className="h-3 rounded bg-sky-500" style={{ width: `${(d.count / maxDay) * 70}%` }} />
+              <div className="h-3 rounded bg-brand-500" style={{ width: `${(d.count / maxDay) * 70}%` }} />
               <span>{d.count}</span>
             </div>
           ))}

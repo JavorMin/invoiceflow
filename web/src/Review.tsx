@@ -25,7 +25,7 @@ const INPUT: Record<State, string> = {
   ok: "border-slate-300 bg-white",
 };
 const BOX: Record<State, string> = {
-  red: "border-rose-500", amber: "border-amber-500", grey: "border-slate-500", ok: "border-sky-500/60",
+  red: "border-rose-500", amber: "border-amber-500", grey: "border-slate-500", ok: "border-brand-500/60",
 };
 
 export default function Review({ id, actor }: { id: number; actor: string }) {
@@ -136,7 +136,7 @@ export default function Review({ id, actor }: { id: number; actor: string }) {
         <div className="mb-2 flex items-center gap-2 text-sm">
           {d.pages.map((p) => (
             <button key={p.page_no} onClick={() => setPage(p.page_no)}
-              className={`rounded px-2 py-0.5 ${p.page_no === pg?.page_no ? "bg-slate-800 text-white" : "bg-slate-100"}`}>p{p.page_no}</button>
+              className={`rounded px-2 py-0.5 ${p.page_no === pg?.page_no ? "bg-brand-700 text-white" : "bg-slate-100"}`}>p{p.page_no}</button>
           ))}
           <span className="ml-2 text-xs text-slate-500">
             {pg && (pg.source === "ocr" ? `OCR ${pg.ocr_engine} · mean conf ${pg.ocr_mean_conf?.toFixed(3)}${pg.rotation ? ` · rotated ${pg.rotation}°` : ""}` : "digital text layer")}
@@ -167,7 +167,7 @@ export default function Review({ id, actor }: { id: number; actor: string }) {
       <section className="space-y-4">
         <div className="rounded-lg bg-white p-4 shadow-sm">
           <div className="flex items-center gap-2">
-            <a href="#/" className="inline-flex items-center gap-1.5 text-sm text-sky-700"><Icon name="back" />Inbox</a>
+            <a href="#/" className="inline-flex items-center gap-1.5 text-sm text-brand-700"><Icon name="back" />Inbox</a>
             <h1 className="truncate font-semibold">#{d.id} {d.filename}</h1>
             <StatusBadge s={d.status} /><ModeBadge m={d.extraction_mode ?? d.mode} />
           </div>
@@ -236,12 +236,12 @@ export default function Review({ id, actor }: { id: number; actor: string }) {
               <input value={reason} onChange={(e) => setReason(e.target.value)} placeholder="Reason to reopen" maxLength={500}
                 className="flex-1 rounded border border-slate-300 px-2 py-1 text-sm" />
               <button onClick={() => run(() => api.reopen(id, actor, reason.trim()))}
-                className="inline-flex items-center gap-1.5 rounded bg-slate-700 px-4 py-1.5 text-sm font-semibold text-white"><Icon name="reopen" />Reopen for review</button>
+                className="inline-flex items-center gap-1.5 rounded bg-brand-700 px-4 py-1.5 text-sm font-semibold text-white"><Icon name="reopen" />Reopen for review</button>
             </div>
           )}
           {d.status === "failed" && (
             <button onClick={() => run(() => api.retry(id, actor))}
-              className="inline-flex items-center gap-1.5 rounded bg-slate-700 px-4 py-1.5 text-sm font-semibold text-white"><Icon name="retry" />Retry processing</button>
+              className="inline-flex items-center gap-1.5 rounded bg-brand-700 px-4 py-1.5 text-sm font-semibold text-white"><Icon name="retry" />Retry processing</button>
           )}
           <p className="mt-2 text-[11px] text-slate-500">Keys: f next flagged field · Enter save and next field · a approve · n next invoice · Esc inbox</p>
         </div>
