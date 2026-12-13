@@ -1,13 +1,13 @@
 <div align="center">
 
-# invoiceflow
+<picture><img src="docs/banner.svg" width="100%" alt="invoiceflow. The model reads. The code decides. One test batch of 102 synthetic invoices: 87 approved, 14 to a person, 1 rejected."></picture>
 
 **Read an invoice, examine each value with code, and send only the problem invoices to a person.**
 
-[![ci](https://github.com/JavorMin/invoiceflow/actions/workflows/ci.yml/badge.svg)](https://github.com/JavorMin/invoiceflow/actions/workflows/ci.yml)
-![Python 3.12](https://img.shields.io/badge/Python-3.12-1D4E89)
-![React 19](https://img.shields.io/badge/React-19-1D4E89)
-![License AGPL-3.0](https://img.shields.io/badge/license-AGPL--3.0-5B6472)
+[![ci](https://img.shields.io/github/actions/workflow/status/JavorMin/invoiceflow/ci.yml?branch=main&label=ci&style=flat-square&labelColor=091413)](https://github.com/JavorMin/invoiceflow/actions/workflows/ci.yml)
+![Python 3.12](https://img.shields.io/badge/Python-3.12-285A48?style=flat-square&labelColor=091413)
+![React 19](https://img.shields.io/badge/React-19-285A48?style=flat-square&labelColor=091413)
+![License AGPL-3.0](https://img.shields.io/badge/license-AGPL--3.0-285A48?style=flat-square&labelColor=091413)
 
 ![The invoiceflow review window: an invoice with a box around each value, and a red message that the total is not correct](docs/screenshot.jpg)
 
@@ -20,18 +20,26 @@
 
 ## Contents
 
-1. [Purpose](#1-purpose)
-2. [How the pipeline operates](#2-how-the-pipeline-operates)
-3. [Test results](#3-test-results)
-4. [Start the system](#4-start-the-system)
-5. [Use the system](#5-use-the-system)
-6. [Connect Claude](#6-connect-claude)
-7. [Do the tests](#7-do-the-tests)
-8. [API](#8-api)
-9. [Limits](#9-limits)
-10. [Files and documents](#10-files-and-documents)
+<table>
+<tr>
+<td align="center" width="20%"><a href="#1-purpose"><img src="docs/icons/receipt.svg" width="44" alt=""><br>Purpose</a></td>
+<td align="center" width="20%"><a href="#2-how-the-pipeline-operates"><img src="docs/icons/route.svg" width="44" alt=""><br>How the pipeline operates</a></td>
+<td align="center" width="20%"><a href="#3-test-results"><img src="docs/icons/stamp.svg" width="44" alt=""><br>Test results</a></td>
+<td align="center" width="20%"><a href="#4-start-the-system"><img src="docs/icons/terminal.svg" width="44" alt=""><br>Start the system</a></td>
+<td align="center" width="20%"><a href="#5-use-the-system"><img src="docs/icons/eye.svg" width="44" alt=""><br>Use the system</a></td>
+</tr>
+<tr>
+<td align="center" width="20%"><a href="#6-connect-claude"><img src="docs/icons/plug.svg" width="44" alt=""><br>Connect Claude</a></td>
+<td align="center" width="20%"><a href="#7-do-the-tests"><img src="docs/icons/flask.svg" width="44" alt=""><br>Do the tests</a></td>
+<td align="center" width="20%"><a href="#8-api"><img src="docs/icons/braces.svg" width="44" alt=""><br>API</a></td>
+<td align="center" width="20%"><a href="#9-limits"><img src="docs/icons/limit.svg" width="44" alt=""><br>Limits</a></td>
+<td align="center" width="20%"><a href="#10-files-and-documents"><img src="docs/icons/folder.svg" width="44" alt=""><br>Files and documents</a></td>
+</tr>
+</table>
 
-## 1. Purpose
+<picture><img src="docs/divider.svg" width="100%" alt=""></picture>
+
+## <picture><img src="docs/icons/receipt.svg" width="36" align="absmiddle" alt=""></picture>&nbsp;1. Purpose
 
 A model can read a difficult invoice, but it can also give an incorrect total. An incorrect total costs money.
 
@@ -44,7 +52,7 @@ The primary rule of this project is: **the model reads, and the code decides.**
 
 All invoices are synthetic. They do not contain real personal data or company data.
 
-## 2. How the pipeline operates
+## <picture><img src="docs/icons/route.svg" width="36" align="absmiddle" alt=""></picture>&nbsp;2. How the pipeline operates
 
 ![Pipeline diagram: the AI step reads the fields. Code finds each value on the page and does 16 rules. The rules select approve, review or reject.](docs/architecture.svg)
 
@@ -74,7 +82,7 @@ All invoices are synthetic. They do not contain real personal data or company da
 
 `rules.toml` contains the limits. You can change them without a change to the code.
 
-## 3. Test results
+## <picture><img src="docs/icons/stamp.svg" width="36" align="absmiddle" alt=""></picture>&nbsp;3. Test results
 
 Date of the test: 2026-12-13. The test used a clean copy of this repository and the offline mode.
 
@@ -117,7 +125,9 @@ Two of the 17 cases are unusual but correct. The system approves these two.
 
 `bakeoff/` contains the program and the results of this comparison.
 
-## 4. Start the system
+<picture><img src="docs/divider.svg" width="100%" alt=""></picture>
+
+## <picture><img src="docs/icons/terminal.svg" width="36" align="absmiddle" alt=""></picture>&nbsp;4. Start the system
 
 You must have [uv](https://docs.astral.sh/uv/) and Node 20.19 or a later version. Keys are not necessary.
 
@@ -155,7 +165,7 @@ You must have [uv](https://docs.astral.sh/uv/) and Node 20.19 or a later version
 
 6. Open <http://127.0.0.1:8103> in a browser.
 
-## 5. Use the system
+## <picture><img src="docs/icons/eye.svg" width="36" align="absmiddle" alt=""></picture>&nbsp;5. Use the system
 
 1. Click **needs review**. The list shows 14 invoices and the rule that stopped each one.
 2. Click `x001.pdf`. The total on this invoice is incorrect by 10.00.
@@ -182,7 +192,7 @@ You cannot approve an invoice with a failed rule unless you write a reason.
 2. Add your vendors to `data/vendors.json`.
 3. Use the command `uv run invoiceflow ingest <folder>`.
 
-## 6. Connect Claude
+## <picture><img src="docs/icons/plug.svg" width="36" align="absmiddle" alt=""></picture>&nbsp;6. Connect Claude
 
 > [!CAUTION]
 > Claude calls cost money. The cost for each invoice is not measured. First do a test with a small number of files.
@@ -191,7 +201,7 @@ You cannot approve an invoice with a failed rule unless you write a reason.
 2. Write your key in `ANTHROPIC_API_KEY`.
 3. Use the command `uv run invoiceflow eval`. It shows the accuracy, the tokens and the cost for each invoice.
 
-## 7. Do the tests
+## <picture><img src="docs/icons/flask.svg" width="36" align="absmiddle" alt=""></picture>&nbsp;7. Do the tests
 
 | Task | Command |
 |---|---|
@@ -202,7 +212,7 @@ You cannot approve an invoice with a failed rule unless you write a reason.
 
 For your data, put a `<name>.truth.json` file adjacent to each invoice. Use the files in `data/labelled/` as an example.
 
-## 8. API
+## <picture><img src="docs/icons/braces.svg" width="36" align="absmiddle" alt=""></picture>&nbsp;8. API
 
 | Method | Path | Function |
 |---|---|---|
@@ -215,7 +225,7 @@ For your data, put a `<name>.truth.json` file adjacent to each invoice. Use the 
 | GET | `/api/export.csv`, `/api/export.json` | Gives the approved invoices. |
 | GET | `/api/metrics`, `/health` | Gives the statistics and the mode. |
 
-## 9. Limits
+## <picture><img src="docs/icons/limit.svg" width="36" align="absmiddle" alt=""></picture>&nbsp;9. Limits
 
 - **The live Claude path has no real test.** The tests use a simulated API.
 - The offline program knows only common labels. For other invoices, most of the results go to review.
@@ -224,7 +234,7 @@ For your data, put a `<name>.truth.json` file adjacent to each invoice. Use the 
 - The system uses one process and SQLite. If the server stops during a file, that file gets the status `failed`. You can start it again.
 - There is no hosted demo.
 
-## 10. Files and documents
+## <picture><img src="docs/icons/folder.svg" width="36" align="absmiddle" alt=""></picture>&nbsp;10. Files and documents
 
 ```text
 invoiceflow/   intake, pages, extract, ground, rules, server, command line
@@ -234,11 +244,13 @@ bakeoff/       comparison of three OCR engines
 web/           React user interface
 tests/         automatic tests
 rules.toml     limits for the rules
-docs/          diagram, screenshot, presentation
+docs/          banner, icons, diagram, screenshot, presentation
 ```
 
 - [Presentation (PDF)](docs/presentation.pdf): a short description of the project with pictures.
 - [DECISIONS.md](DECISIONS.md): each technical decision, the options and the data.
+
+<picture><img src="docs/divider.svg" width="100%" alt=""></picture>
 
 **Language:** This file follows the writing rules of ASD-STE100 Simplified Technical English. It has no formal STE certification.
 

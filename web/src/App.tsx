@@ -1,6 +1,7 @@
 import { useCallback, useEffect, useState } from "react";
 import { api, type Listing, type Metrics, type Mode, type Status } from "./api";
 import Review from "./Review";
+import { Icon, LOGO } from "./icons";
 
 export const STATUS_STYLE: Record<Status, string> = {
   queued: "bg-slate-200 text-slate-700", extracting: "bg-sky-100 text-sky-800",
@@ -49,10 +50,10 @@ export default function App() {
         </div>
       )}
       <header className="flex items-center gap-6 border-b border-slate-200 bg-white px-6 py-3">
-        <a href="#/" className="text-lg font-bold">invoiceflow</a>
+        <a href="#/" className="flex items-center gap-2 text-lg font-bold"><img src={LOGO} alt="" className="size-7" />invoiceflow</a>
         <nav className="flex gap-4 text-sm">
-          <a href="#/" className={!invoiceId && hash !== "#/metrics" ? "font-semibold" : "text-slate-600"}>Inbox</a>
-          <a href="#/metrics" className={hash === "#/metrics" ? "font-semibold" : "text-slate-600"}>Metrics</a>
+          <a href="#/" className={`inline-flex items-center gap-1.5 ${!invoiceId && hash !== "#/metrics" ? "font-semibold" : "text-slate-600"}`}><Icon name="inbox" />Inbox</a>
+          <a href="#/metrics" className={`inline-flex items-center gap-1.5 ${hash === "#/metrics" ? "font-semibold" : "text-slate-600"}`}><Icon name="chart" />Metrics</a>
         </nav>
         <span className="ml-auto text-xs text-slate-500">
           {health ? <>model {health.model} · OCR {health.ocr_engine}</> : "backend not reachable"}
@@ -104,6 +105,7 @@ function Inbox() {
       <div onDragOver={(e) => { e.preventDefault(); setDrag(true); }} onDragLeave={() => setDrag(false)}
         onDrop={(e) => { e.preventDefault(); setDrag(false); upload([...e.dataTransfer.files]); }}
         className={`rounded-lg border-2 border-dashed p-6 text-center text-sm ${drag ? "border-sky-500 bg-sky-50" : "border-slate-300 bg-white"}`}>
+        <Icon name="receipt" className="mx-auto mb-1 block! size-7 text-slate-400" />
         Drop invoices here (PDF, PNG, JPEG) or{" "}
         <label className="cursor-pointer text-sky-700 underline">
           choose files
@@ -125,8 +127,8 @@ function Inbox() {
           {allReasons.map((r) => <option key={r}>{r}</option>)}
         </select>
         <span className="ml-auto flex gap-3">
-          <a className="text-sky-700 underline" href="/api/export.csv">Export CSV</a>
-          <a className="text-sky-700 underline" href="/api/export.json">Export JSON</a>
+          <a className="inline-flex items-center gap-1.5 text-sky-700 underline" href="/api/export.csv"><Icon name="download" />Export CSV</a>
+          <a className="inline-flex items-center gap-1.5 text-sky-700 underline" href="/api/export.json"><Icon name="download" />Export JSON</a>
         </span>
       </div>
 
@@ -181,7 +183,7 @@ function MetricsPage() {
       </div>
       <div className="grid gap-6 md:grid-cols-2">
         <section className="rounded-lg bg-white p-4 shadow-sm">
-          <h2 className="mb-3 font-semibold">Processed per day</h2>
+          <h2 className="mb-3 flex items-center gap-2 font-semibold"><Icon name="chart" className="size-5" />Processed per day</h2>
           {m.per_day.map((d) => (
             <div key={d.day} className="flex items-center gap-2 text-sm">
               <span className="w-24 font-mono text-xs">{d.day}</span>
@@ -191,7 +193,7 @@ function MetricsPage() {
           ))}
         </section>
         <section className="rounded-lg bg-white p-4 shadow-sm">
-          <h2 className="mb-3 font-semibold">Top review reasons (first routing)</h2>
+          <h2 className="mb-3 flex items-center gap-2 font-semibold"><Icon name="eye" className="size-5" />Top review reasons (first routing)</h2>
           {m.top_reasons.length ? m.top_reasons.map((r) => (
             <div key={r.rule_id} className="flex justify-between border-b border-slate-100 py-1 text-sm">
               <span className="font-mono">{r.rule_id}</span>
@@ -201,7 +203,7 @@ function MetricsPage() {
         </section>
       </div>
       <section className="rounded-lg bg-white p-4 shadow-sm">
-        <h2 className="mb-1 font-semibold">Field accuracy from the last eval</h2>
+        <h2 className="mb-1 flex items-center gap-2 font-semibold"><Icon name="ground" className="size-5" />Field accuracy from the last eval</h2>
         {!ev ? <p className="text-sm text-slate-400">No eval run yet (uv run invoiceflow eval).</p> : (
           <>
             <p className="mb-3 text-xs text-slate-500">

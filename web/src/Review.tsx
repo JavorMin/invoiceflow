@@ -1,6 +1,7 @@
 import { useCallback, useEffect, useRef, useState } from "react";
 import { api, ApiError, type Detail, type Field, type Rule } from "./api";
 import { ModeBadge, StatusBadge } from "./App";
+import { Icon } from "./icons";
 
 const LABEL: Record<string, string> = {
   vendor_name: "Vendor", vendor_tax_id: "Vendor tax id", vendor_address: "Vendor address", customer_name: "Customer",
@@ -141,9 +142,9 @@ export default function Review({ id, actor }: { id: number; actor: string }) {
             {pg && (pg.source === "ocr" ? `OCR ${pg.ocr_engine} · mean conf ${pg.ocr_mean_conf?.toFixed(3)}${pg.rotation ? ` · rotated ${pg.rotation}°` : ""}` : "digital text layer")}
           </span>
           <span className="ml-auto flex gap-1">
-            <button className="rounded bg-slate-100 px-2" onClick={() => setZoom((z) => Math.max(0.5, z - 0.25))}>-</button>
+            <button className="rounded bg-slate-100 px-2" aria-label="Zoom out" onClick={() => setZoom((z) => Math.max(0.5, z - 0.25))}><Icon name="minus" className="size-3.5" /></button>
             <button className="rounded bg-slate-100 px-2" onClick={() => setZoom(1)}>{Math.round(zoom * 100)}%</button>
-            <button className="rounded bg-slate-100 px-2" onClick={() => setZoom((z) => Math.min(4, z + 0.25))}>+</button>
+            <button className="rounded bg-slate-100 px-2" aria-label="Zoom in" onClick={() => setZoom((z) => Math.min(4, z + 0.25))}><Icon name="plus" className="size-3.5" /></button>
           </span>
         </div>
         {pg ? (
@@ -166,7 +167,7 @@ export default function Review({ id, actor }: { id: number; actor: string }) {
       <section className="space-y-4">
         <div className="rounded-lg bg-white p-4 shadow-sm">
           <div className="flex items-center gap-2">
-            <a href="#/" className="text-sm text-sky-700">&larr; Inbox</a>
+            <a href="#/" className="inline-flex items-center gap-1.5 text-sm text-sky-700"><Icon name="back" />Inbox</a>
             <h1 className="truncate font-semibold">#{d.id} {d.filename}</h1>
             <StatusBadge s={d.status} /><ModeBadge m={d.extraction_mode ?? d.mode} />
           </div>
@@ -185,13 +186,13 @@ export default function Review({ id, actor }: { id: number; actor: string }) {
 
         {(["header", "amounts"] as const).map((g) => (
           <div key={g} className="rounded-lg bg-white p-3 shadow-sm">
-            <h2 className="mb-1 text-xs font-semibold uppercase text-slate-500">{g}</h2>
+            <h2 className="mb-1 flex items-center gap-1.5 text-xs font-semibold uppercase text-slate-500"><Icon name={g === "header" ? "receipt" : "calc"} />{g}</h2>
             {d.fields.filter((f) => f.group === g).map(fieldRow)}
           </div>
         ))}
 
         <div className="rounded-lg bg-white p-3 shadow-sm text-sm">
-          <h2 className="mb-1 text-xs font-semibold uppercase text-slate-500">lines</h2>
+          <h2 className="mb-1 flex items-center gap-1.5 text-xs font-semibold uppercase text-slate-500"><Icon name="plan" />lines</h2>
           <table className="w-full font-mono text-xs">
             <tbody>
               {d.line_items.map((l, i) => (
@@ -219,13 +220,14 @@ export default function Review({ id, actor }: { id: number; actor: string }) {
                   className="w-full rounded border border-rose-300 px-2 py-1 text-sm" />
               )}
               <div className="flex gap-2">
-                <button onClick={approve} className="rounded bg-emerald-600 px-4 py-1.5 text-sm font-semibold text-white">
+                <button onClick={approve} className="inline-flex items-center gap-1.5 rounded bg-emerald-600 px-4 py-1.5 text-sm font-semibold text-white">
+                  <Icon name="stamp" />
                   {fails.length ? "Approve with override" : "Approve"} (a)
                 </button>
                 <input value={reason} onChange={(e) => setReason(e.target.value)} placeholder="Reject reason" maxLength={500}
                   className="flex-1 rounded border border-slate-300 px-2 py-1 text-sm" />
                 <button disabled={!reason.trim()} onClick={() => run(() => api.reject(id, actor, reason.trim()), nextInvoice)}
-                  className="rounded bg-rose-600 px-4 py-1.5 text-sm font-semibold text-white disabled:opacity-40">Reject</button>
+                  className="inline-flex items-center gap-1.5 rounded bg-rose-600 px-4 py-1.5 text-sm font-semibold text-white disabled:opacity-40"><Icon name="cross" />Reject</button>
               </div>
             </div>
           )}
@@ -234,12 +236,12 @@ export default function Review({ id, actor }: { id: number; actor: string }) {
               <input value={reason} onChange={(e) => setReason(e.target.value)} placeholder="Reason to reopen" maxLength={500}
                 className="flex-1 rounded border border-slate-300 px-2 py-1 text-sm" />
               <button onClick={() => run(() => api.reopen(id, actor, reason.trim()))}
-                className="rounded bg-slate-700 px-4 py-1.5 text-sm font-semibold text-white">Reopen for review</button>
+                className="inline-flex items-center gap-1.5 rounded bg-slate-700 px-4 py-1.5 text-sm font-semibold text-white"><Icon name="reopen" />Reopen for review</button>
             </div>
           )}
           {d.status === "failed" && (
             <button onClick={() => run(() => api.retry(id, actor))}
-              className="rounded bg-slate-700 px-4 py-1.5 text-sm font-semibold text-white">Retry processing</button>
+              className="inline-flex items-center gap-1.5 rounded bg-slate-700 px-4 py-1.5 text-sm font-semibold text-white"><Icon name="retry" />Retry processing</button>
           )}
           <p className="mt-2 text-[11px] text-slate-500">Keys: f next flagged field · Enter save and next field · a approve · n next invoice · Esc inbox</p>
         </div>
@@ -252,7 +254,7 @@ export default function Review({ id, actor }: { id: number; actor: string }) {
         </details>
 
         <div className="rounded-lg bg-white p-3 shadow-sm text-xs">
-          <h2 className="mb-1 font-semibold uppercase text-slate-500">audit trail</h2>
+          <h2 className="mb-1 flex items-center gap-1.5 font-semibold uppercase text-slate-500"><Icon name="clock" />audit trail</h2>
           {d.audit.map((a, i) => (
             <div key={i} className="border-t border-slate-100 py-0.5">
               <span className="text-slate-400">{a.at}</span> <b>{a.actor}</b> {a.action}
