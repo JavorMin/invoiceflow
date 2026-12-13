@@ -1,0 +1,14 @@
+{
+  "engine": "paddle",
+  "device": "paddlepaddle CPU",
+  "pages": 10,
+  "word_recall": 1.0,
+  "word_precision": 1.0,
+  "key_value_recall": 1.0,
+  "mean_box_iou": 0.7518,
+  "mean_confidence": 0.9964,
+  "seconds_per_page": 19.681,
+  "init_plus_first_page_s": 30.5,
+  "venv_mb": 884,
+  "model_cache_mb": 133
+}

@@ -1,0 +1,65 @@
+{
+  "case_id": "d001",
+  "file": "d001.jpg",
+  "category": "degraded",
+  "layout": "classic",
+  "date_format": "iso",
+  "description": "degraded scan (jpg)",
+  "expected": {
+    "status": "auto_approved",
+    "reasons": []
+  },
+  "fields": {
+    "document_type": "invoice",
+    "vendor_name": "Ironclad IT Solutions Inc",
+    "vendor_tax_id": "ZZ600700800",
+    "vendor_address": "77 Example Parkway, Codeville",
+    "customer_name": "Sample Buyer Ltd",
+    "customer_tax_id": "ZZ900800700",
+    "invoice_number": "IIT-5044",
+    "po_number": null,
+    "invoice_date": "2026-07-27",
+    "due_date": "2026-08-26",
+    "currency": "USD",
+    "subtotal": "465.30",
+    "tax_amount": "37.22",
+    "total": "502.52",
+    "tax_breakdown": [
+      {
+        "rate_percent": "8",
+        "base": "465.30",
+        "amount": "37.22"
+      }
+    ],
+    "line_items": [
+      {
+        "description": "Laptop support, per hour",
+        "quantity": "12",
+        "unit_price": "18.97",
+        "amount": "227.64"
+      },
+      {
+        "description": "Laptop support, per hour",
+        "quantity": "1",
+        "unit_price": "237.66",
+        "amount": "237.66"
+      }
+    ]
+  },
+  "printed": {
+    "invoice_number": "IIT-5044",
+    "invoice_date": "2026-07-27",
+    "due_date": "2026-08-26",
+    "subtotal": "$465.30",
+    "tax_amount": "$37.22",
+    "total": "$502.52"
+  },
+  "degrade": {
+    "angle": 1.61,
+    "blur": 0.34,
+    "noise": 7.6,
+    "jpeg": 51,
+    "shadow": 0.24,
+    "dpi": 150
+  }
+}

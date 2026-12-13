@@ -1,0 +1,63 @@
+{
+  "case_id": "c018",
+  "file": "c018.pdf",
+  "category": "clean",
+  "layout": "minimal",
+  "date_format": "dmy_text",
+  "description": "clean digital invoice",
+  "expected": {
+    "status": "auto_approved",
+    "reasons": []
+  },
+  "fields": {
+    "document_type": "invoice",
+    "vendor_name": "Harbor Lane Catering Ltd",
+    "vendor_tax_id": "ZZ500600700",
+    "vendor_address": "3 Fictional Quay, Portsample",
+    "customer_name": "Sample Buyer Ltd",
+    "customer_tax_id": "ZZ900800700",
+    "invoice_number": "HLC-8742",
+    "po_number": null,
+    "invoice_date": "2026-03-07",
+    "due_date": "2026-04-06",
+    "currency": "USD",
+    "subtotal": "1700.39",
+    "tax_amount": "119.03",
+    "total": "1819.42",
+    "tax_breakdown": [
+      {
+        "rate_percent": "7",
+        "base": "1700.39",
+        "amount": "119.03"
+      }
+    ],
+    "line_items": [
+      {
+        "description": "Meeting room snacks",
+        "quantity": "4",
+        "unit_price": "169.67",
+        "amount": "678.68"
+      },
+      {
+        "description": "Fruit basket",
+        "quantity": "7",
+        "unit_price": "49.50",
+        "amount": "346.50"
+      },
+      {
+        "description": "Meeting room snacks",
+        "quantity": "3",
+        "unit_price": "225.07",
+        "amount": "675.21"
+      }
+    ]
+  },
+  "printed": {
+    "invoice_number": "HLC-8742",
+    "invoice_date": "7 Mar 2026",
+    "due_date": "6 Apr 2026",
+    "subtotal": "1,700.39",
+    "tax_amount": "119.03",
+    "total": "1,819.42"
+  }
+}

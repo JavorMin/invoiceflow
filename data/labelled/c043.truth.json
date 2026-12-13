@@ -1,0 +1,63 @@
+{
+  "case_id": "c043",
+  "file": "c043.pdf",
+  "category": "clean",
+  "layout": "classic",
+  "date_format": "dmy_text",
+  "description": "clean digital invoice",
+  "expected": {
+    "status": "auto_approved",
+    "reasons": []
+  },
+  "fields": {
+    "document_type": "invoice",
+    "vendor_name": "Cobalt Print & Paper Ltd",
+    "vendor_tax_id": "ZZ300400500",
+    "vendor_address": "8 Mock Lane, Testford",
+    "customer_name": "Sample Buyer Ltd",
+    "customer_tax_id": "ZZ900800700",
+    "invoice_number": "CPP/26/0901",
+    "po_number": null,
+    "invoice_date": "2026-03-26",
+    "due_date": "2026-04-09",
+    "currency": "EUR",
+    "subtotal": "6217.43",
+    "tax_amount": "559.57",
+    "total": "6777.00",
+    "tax_breakdown": [
+      {
+        "rate_percent": "9",
+        "base": "6217.43",
+        "amount": "559.57"
+      }
+    ],
+    "line_items": [
+      {
+        "description": "Brochure print run, A5",
+        "quantity": "12",
+        "unit_price": "125.18",
+        "amount": "1502.16"
+      },
+      {
+        "description": "Brochure print run, A5",
+        "quantity": "10",
+        "unit_price": "163.89",
+        "amount": "1638.90"
+      },
+      {
+        "description": "Binding service",
+        "quantity": "11",
+        "unit_price": "279.67",
+        "amount": "3076.37"
+      }
+    ]
+  },
+  "printed": {
+    "invoice_number": "CPP/26/0901",
+    "invoice_date": "26 Mar 2026",
+    "due_date": "9 Apr 2026",
+    "subtotal": "\u20ac6,217.43",
+    "tax_amount": "\u20ac559.57",
+    "total": "\u20ac6,777.00"
+  }
+}

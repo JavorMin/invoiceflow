@@ -1,0 +1,68 @@
+{
+  "case_id": "c056",
+  "file": "c056.pdf",
+  "category": "clean",
+  "layout": "modern",
+  "date_format": "iso",
+  "description": "clean digital invoice with two VAT rates",
+  "expected": {
+    "status": "auto_approved",
+    "reasons": []
+  },
+  "fields": {
+    "document_type": "invoice",
+    "vendor_name": "Bluepeak Logistics GmbH",
+    "vendor_tax_id": "ZZ200300400",
+    "vendor_address": "4 Sample Allee, Exampleburg",
+    "customer_name": "Sample Buyer Ltd",
+    "customer_tax_id": "ZZ900800700",
+    "invoice_number": "BLP-2026-4186",
+    "po_number": null,
+    "invoice_date": "2026-01-16",
+    "due_date": "2026-01-30",
+    "currency": "EUR",
+    "subtotal": "1735.20",
+    "tax_amount": "285.26",
+    "total": "2020.46",
+    "tax_breakdown": [
+      {
+        "rate_percent": "20",
+        "base": "1323.33",
+        "amount": "264.67"
+      },
+      {
+        "rate_percent": "5",
+        "base": "411.87",
+        "amount": "20.59"
+      }
+    ],
+    "line_items": [
+      {
+        "description": "Express courier run",
+        "quantity": "3",
+        "unit_price": "70.35",
+        "amount": "211.05"
+      },
+      {
+        "description": "Fuel surcharge",
+        "quantity": "3",
+        "unit_price": "137.29",
+        "amount": "411.87"
+      },
+      {
+        "description": "Fuel surcharge",
+        "quantity": "6",
+        "unit_price": "185.38",
+        "amount": "1112.28"
+      }
+    ]
+  },
+  "printed": {
+    "invoice_number": "BLP-2026-4186",
+    "invoice_date": "2026-01-16",
+    "due_date": "2026-01-30",
+    "subtotal": "1,735.20 EUR",
+    "tax_amount": "285.26 EUR",
+    "total": "2,020.46 EUR"
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "case_id": "c026",
+  "file": "c026.pdf",
+  "category": "clean",
+  "layout": "modern",
+  "date_format": "dmy_text",
+  "description": "clean digital invoice",
+  "expected": {
+    "status": "auto_approved",
+    "reasons": []
+  },
+  "fields": {
+    "document_type": "invoice",
+    "vendor_name": "Cobalt Print & Paper Ltd",
+    "vendor_tax_id": "ZZ300400500",
+    "vendor_address": "8 Mock Lane, Testford",
+    "customer_name": "Sample Buyer Ltd",
+    "customer_tax_id": "ZZ900800700",
+    "invoice_number": "CPP/26/1977",
+    "po_number": null,
+    "invoice_date": "2026-09-14",
+    "due_date": "2026-10-14",
+    "currency": "USD",
+    "subtotal": "4380.10",
+    "tax_amount": "262.81",
+    "total": "4642.91",
+    "tax_breakdown": [
+      {
+        "rate_percent": "6",
+        "base": "4380.10",
+        "amount": "262.81"
+      }
+    ],
+    "line_items": [
+      {
+        "description": "Brochure print run, A5",
+        "quantity": "7",
+        "unit_price": "185.29",
+        "amount": "1297.03"
+      },
+      {
+        "description": "Business cards, 500",
+        "quantity": "5",
+        "unit_price": "102.09",
+        "amount": "510.45"
+      },
+      {
+        "description": "Poster A2, matt",
+        "quantity": "8",
+        "unit_price": "291.14",
+        "amount": "2329.12"
+      },
+      {
+        "description": "Business cards, 500",
+        "quantity": "1",
+        "unit_price": "243.50",
+        "amount": "243.50"
+      }
+    ]
+  },
+  "printed": {
+    "invoice_number": "CPP/26/1977",
+    "invoice_date": "14 Sep 2026",
+    "due_date": "14 Oct 2026",
+    "subtotal": "4,380.10 USD",
+    "tax_amount": "262.81 USD",
+    "total": "4,642.91 USD"
+  }
+}

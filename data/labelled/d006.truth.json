@@ -1,0 +1,65 @@
+{
+  "case_id": "d006",
+  "file": "d006.jpg",
+  "category": "degraded",
+  "layout": "minimal",
+  "date_format": "iso",
+  "description": "degraded scan (jpg)",
+  "expected": {
+    "status": "auto_approved",
+    "reasons": []
+  },
+  "fields": {
+    "document_type": "invoice",
+    "vendor_name": "Acme Supplies Ltd",
+    "vendor_tax_id": "ZZ100200300",
+    "vendor_address": "12 Placeholder Road, Sampletown",
+    "customer_name": "Sample Buyer Ltd",
+    "customer_tax_id": "ZZ900800700",
+    "invoice_number": "INV-8460",
+    "po_number": null,
+    "invoice_date": "2026-09-03",
+    "due_date": "2026-10-03",
+    "currency": "EUR",
+    "subtotal": "614.43",
+    "tax_amount": "55.30",
+    "total": "669.73",
+    "tax_breakdown": [
+      {
+        "rate_percent": "9",
+        "base": "614.43",
+        "amount": "55.30"
+      }
+    ],
+    "line_items": [
+      {
+        "description": "A4 copier paper, box",
+        "quantity": "1",
+        "unit_price": "23.57",
+        "amount": "23.57"
+      },
+      {
+        "description": "Desk organiser set",
+        "quantity": "2",
+        "unit_price": "295.43",
+        "amount": "590.86"
+      }
+    ]
+  },
+  "printed": {
+    "invoice_number": "INV-8460",
+    "invoice_date": "2026-09-03",
+    "due_date": "2026-10-03",
+    "subtotal": "614.43",
+    "tax_amount": "55.30",
+    "total": "669.73"
+  },
+  "degrade": {
+    "angle": 1.33,
+    "blur": 0.34,
+    "noise": 6.7,
+    "jpeg": 59,
+    "shadow": 0.07,
+    "dpi": 200
+  }
+}

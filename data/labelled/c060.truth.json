@@ -1,0 +1,69 @@
+{
+  "case_id": "c060",
+  "file": "c060.pdf",
+  "category": "clean",
+  "layout": "minimal",
+  "date_format": "iso",
+  "description": "clean digital invoice",
+  "expected": {
+    "status": "auto_approved",
+    "reasons": []
+  },
+  "fields": {
+    "document_type": "invoice",
+    "vendor_name": "Juniper Cleaning Co",
+    "vendor_tax_id": "ZZ700800900",
+    "vendor_address": "15 Specimen Road, Mocktown",
+    "customer_name": "Sample Buyer Ltd",
+    "customer_tax_id": "ZZ900800700",
+    "invoice_number": "JCC-2026-890",
+    "po_number": "PO-18383",
+    "invoice_date": "2026-02-09",
+    "due_date": "2026-03-11",
+    "currency": "USD",
+    "subtotal": "3494.89",
+    "tax_amount": "279.59",
+    "total": "3774.48",
+    "tax_breakdown": [
+      {
+        "rate_percent": "8",
+        "base": "3494.89",
+        "amount": "279.59"
+      }
+    ],
+    "line_items": [
+      {
+        "description": "Carpet shampoo",
+        "quantity": "6",
+        "unit_price": "69.84",
+        "amount": "419.04"
+      },
+      {
+        "description": "Carpet shampoo",
+        "quantity": "12",
+        "unit_price": "39.55",
+        "amount": "474.60"
+      },
+      {
+        "description": "Sanitary supplies",
+        "quantity": "7",
+        "unit_price": "206.67",
+        "amount": "1446.69"
+      },
+      {
+        "description": "Floor polishing",
+        "quantity": "4",
+        "unit_price": "288.64",
+        "amount": "1154.56"
+      }
+    ]
+  },
+  "printed": {
+    "invoice_number": "JCC-2026-890",
+    "invoice_date": "2026-02-09",
+    "due_date": "2026-03-11",
+    "subtotal": "3,494.89",
+    "tax_amount": "279.59",
+    "total": "3,774.48"
+  }
+}

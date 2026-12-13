@@ -1,0 +1,57 @@
+{
+  "case_id": "c030",
+  "file": "c030.pdf",
+  "category": "clean",
+  "layout": "minimal",
+  "date_format": "iso",
+  "description": "clean digital invoice",
+  "expected": {
+    "status": "auto_approved",
+    "reasons": []
+  },
+  "fields": {
+    "document_type": "invoice",
+    "vendor_name": "Kestrel Electrical Supplies Ltd",
+    "vendor_tax_id": "ZZ800900100",
+    "vendor_address": "9 Template Close, Voltham",
+    "customer_name": "Sample Buyer Ltd",
+    "customer_tax_id": "ZZ900800700",
+    "invoice_number": "KES-00626",
+    "po_number": "PO-33767",
+    "invoice_date": "2026-03-06",
+    "due_date": "2026-03-20",
+    "currency": "EUR",
+    "subtotal": "2062.28",
+    "tax_amount": "412.46",
+    "total": "2474.74",
+    "tax_breakdown": [
+      {
+        "rate_percent": "20",
+        "base": "2062.28",
+        "amount": "412.46"
+      }
+    ],
+    "line_items": [
+      {
+        "description": "Socket outlet, double",
+        "quantity": "2",
+        "unit_price": "145.42",
+        "amount": "290.84"
+      },
+      {
+        "description": "Circuit breaker 16A",
+        "quantity": "6",
+        "unit_price": "295.24",
+        "amount": "1771.44"
+      }
+    ]
+  },
+  "printed": {
+    "invoice_number": "KES-00626",
+    "invoice_date": "2026-03-06",
+    "due_date": "2026-03-20",
+    "subtotal": "2,062.28",
+    "tax_amount": "412.46",
+    "total": "2,474.74"
+  }
+}

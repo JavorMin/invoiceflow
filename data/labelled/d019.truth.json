@@ -1,0 +1,65 @@
+{
+  "case_id": "d019",
+  "file": "d019.jpg",
+  "category": "degraded",
+  "layout": "classic",
+  "date_format": "dmy_text",
+  "description": "degraded scan (jpg)",
+  "expected": {
+    "status": "auto_approved",
+    "reasons": []
+  },
+  "fields": {
+    "document_type": "invoice",
+    "vendor_name": "Acme Supplies Ltd",
+    "vendor_tax_id": "ZZ100200300",
+    "vendor_address": "12 Placeholder Road, Sampletown",
+    "customer_name": "Sample Buyer Ltd",
+    "customer_tax_id": "ZZ900800700",
+    "invoice_number": "INV-7539",
+    "po_number": null,
+    "invoice_date": "2026-10-01",
+    "due_date": "2026-10-31",
+    "currency": "EUR",
+    "subtotal": "107.95",
+    "tax_amount": "9.72",
+    "total": "117.67",
+    "tax_breakdown": [
+      {
+        "rate_percent": "9",
+        "base": "107.95",
+        "amount": "9.72"
+      }
+    ],
+    "line_items": [
+      {
+        "description": "Toner cartridge, black",
+        "quantity": "11",
+        "unit_price": "7.04",
+        "amount": "77.44"
+      },
+      {
+        "description": "Ballpoint pens, pack of 50",
+        "quantity": "3",
+        "unit_price": "10.17",
+        "amount": "30.51"
+      }
+    ]
+  },
+  "printed": {
+    "invoice_number": "INV-7539",
+    "invoice_date": "1 Oct 2026",
+    "due_date": "31 Oct 2026",
+    "subtotal": "\u20ac107.95",
+    "tax_amount": "\u20ac9.72",
+    "total": "\u20ac117.67"
+  },
+  "degrade": {
+    "angle": 1.19,
+    "blur": 0.9,
+    "noise": 4.6,
+    "jpeg": 50,
+    "shadow": 0.04,
+    "dpi": 200
+  }
+}

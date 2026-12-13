@@ -1,0 +1,53 @@
+{
+  "case_id": "x013",
+  "file": "x013.pdf",
+  "category": "adversarial",
+  "layout": "classic",
+  "date_format": "dmy_text",
+  "description": "negative total on a regular invoice (not a credit note)",
+  "expected": {
+    "status": "needs_review",
+    "reasons": [
+      "V12"
+    ]
+  },
+  "fields": {
+    "document_type": "invoice",
+    "vendor_name": "Kestrel Electrical Supplies Ltd",
+    "vendor_tax_id": "ZZ800900100",
+    "vendor_address": "9 Template Close, Voltham",
+    "customer_name": "Sample Buyer Ltd",
+    "customer_tax_id": "ZZ900800700",
+    "invoice_number": "KES-00396",
+    "po_number": null,
+    "invoice_date": "2026-06-10",
+    "due_date": "2026-06-24",
+    "currency": "USD",
+    "subtotal": "-618.03",
+    "tax_amount": "-49.44",
+    "total": "-667.47",
+    "tax_breakdown": [
+      {
+        "rate_percent": "8",
+        "base": "-618.03",
+        "amount": "-49.44"
+      }
+    ],
+    "line_items": [
+      {
+        "description": "Circuit breaker 16A",
+        "quantity": "9",
+        "unit_price": "-68.67",
+        "amount": "-618.03"
+      }
+    ]
+  },
+  "printed": {
+    "invoice_number": "KES-00396",
+    "invoice_date": "10 Jun 2026",
+    "due_date": "24 Jun 2026",
+    "subtotal": "-$618.03",
+    "tax_amount": "-$49.44",
+    "total": "-$667.47"
+  }
+}

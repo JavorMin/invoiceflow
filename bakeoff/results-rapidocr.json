@@ -1,0 +1,14 @@
+{
+  "engine": "rapidocr",
+  "device": "onnxruntime CPU",
+  "pages": 10,
+  "word_recall": 1.0,
+  "word_precision": 1.0,
+  "key_value_recall": 1.0,
+  "mean_box_iou": 0.8557,
+  "mean_confidence": 0.999,
+  "seconds_per_page": 1.75,
+  "init_plus_first_page_s": 3.1,
+  "venv_mb": 388,
+  "model_cache_mb": 0
+}

@@ -1,0 +1,57 @@
+{
+  "case_id": "c022",
+  "file": "c022.pdf",
+  "category": "clean",
+  "layout": "letter",
+  "date_format": "mdy_slash",
+  "description": "clean digital invoice",
+  "expected": {
+    "status": "auto_approved",
+    "reasons": []
+  },
+  "fields": {
+    "document_type": "invoice",
+    "vendor_name": "Kestrel Electrical Supplies Ltd",
+    "vendor_tax_id": "ZZ800900100",
+    "vendor_address": "9 Template Close, Voltham",
+    "customer_name": "Sample Buyer Ltd",
+    "customer_tax_id": "ZZ900800700",
+    "invoice_number": "KES-00833",
+    "po_number": "PO-96146",
+    "invoice_date": "2026-03-25",
+    "due_date": "2026-04-24",
+    "currency": "USD",
+    "subtotal": "2605.04",
+    "tax_amount": "156.30",
+    "total": "2761.34",
+    "tax_breakdown": [
+      {
+        "rate_percent": "6",
+        "base": "2605.04",
+        "amount": "156.30"
+      }
+    ],
+    "line_items": [
+      {
+        "description": "Circuit breaker 16A",
+        "quantity": "2",
+        "unit_price": "105.92",
+        "amount": "211.84"
+      },
+      {
+        "description": "Circuit breaker 16A",
+        "quantity": "10",
+        "unit_price": "239.32",
+        "amount": "2393.20"
+      }
+    ]
+  },
+  "printed": {
+    "invoice_number": "KES-00833",
+    "invoice_date": "03/25/2026",
+    "due_date": "04/24/2026",
+    "subtotal": "$2,605.04",
+    "tax_amount": "$156.30",
+    "total": "$2,761.34"
+  }
+}

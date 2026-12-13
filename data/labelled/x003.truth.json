@@ -1,0 +1,75 @@
+{
+  "case_id": "x003",
+  "file": "x003.pdf",
+  "category": "adversarial",
+  "layout": "compact",
+  "date_format": "dmy_slash",
+  "description": "ambiguous numeric date 03/04/2026 with no day/month clue",
+  "expected": {
+    "status": "needs_review",
+    "reasons": [
+      "V06"
+    ]
+  },
+  "fields": {
+    "document_type": "invoice",
+    "vendor_name": "Cobalt Print & Paper Ltd",
+    "vendor_tax_id": "ZZ300400500",
+    "vendor_address": "8 Mock Lane, Testford",
+    "customer_name": "Sample Buyer Ltd",
+    "customer_tax_id": "ZZ900800700",
+    "invoice_number": "CPP/26/5182",
+    "po_number": null,
+    "invoice_date": "2026-04-03",
+    "due_date": "2026-05-03",
+    "currency": "EUR",
+    "subtotal": "2980.12",
+    "tax_amount": "268.21",
+    "total": "3248.33",
+    "tax_breakdown": [
+      {
+        "rate_percent": "9",
+        "base": "2980.12",
+        "amount": "268.21"
+      }
+    ],
+    "line_items": [
+      {
+        "description": "Poster A2, matt",
+        "quantity": "4",
+        "unit_price": "167.93",
+        "amount": "671.72"
+      },
+      {
+        "description": "Poster A2, matt",
+        "quantity": "6",
+        "unit_price": "261.55",
+        "amount": "1569.30"
+      },
+      {
+        "description": "Brochure print run, A5",
+        "quantity": "10",
+        "unit_price": "31.67",
+        "amount": "316.70"
+      },
+      {
+        "description": "Poster A2, matt",
+        "quantity": "6",
+        "unit_price": "70.40",
+        "amount": "422.40"
+      }
+    ]
+  },
+  "printed": {
+    "invoice_number": "CPP/26/5182",
+    "invoice_date": "03/04/2026",
+    "due_date": "03/05/2026",
+    "subtotal": "2,980.12",
+    "tax_amount": "268.21",
+    "total": "3,248.33"
+  },
+  "expected_fields": {
+    "invoice_date": null,
+    "due_date": null
+  }
+}

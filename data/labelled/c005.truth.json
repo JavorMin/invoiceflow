@@ -1,0 +1,51 @@
+{
+  "case_id": "c005",
+  "file": "c005.pdf",
+  "category": "clean",
+  "layout": "boxed",
+  "date_format": "dmy_text",
+  "description": "clean digital invoice",
+  "expected": {
+    "status": "auto_approved",
+    "reasons": []
+  },
+  "fields": {
+    "document_type": "invoice",
+    "vendor_name": "Juniper Cleaning Co",
+    "vendor_tax_id": "ZZ700800900",
+    "vendor_address": "15 Specimen Road, Mocktown",
+    "customer_name": "Sample Buyer Ltd",
+    "customer_tax_id": "ZZ900800700",
+    "invoice_number": "JCC-2026-828",
+    "po_number": null,
+    "invoice_date": "2026-10-13",
+    "due_date": "2026-11-12",
+    "currency": "EUR",
+    "subtotal": "3186.72",
+    "tax_amount": "286.80",
+    "total": "3473.52",
+    "tax_breakdown": [
+      {
+        "rate_percent": "9",
+        "base": "3186.72",
+        "amount": "286.80"
+      }
+    ],
+    "line_items": [
+      {
+        "description": "Deep clean, kitchen",
+        "quantity": "12",
+        "unit_price": "265.56",
+        "amount": "3186.72"
+      }
+    ]
+  },
+  "printed": {
+    "invoice_number": "JCC-2026-828",
+    "invoice_date": "13 Oct 2026",
+    "due_date": "12 Nov 2026",
+    "subtotal": "EUR 3,186.72",
+    "tax_amount": "EUR 286.80",
+    "total": "EUR 3,473.52"
+  }
+}

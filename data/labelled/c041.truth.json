@@ -1,0 +1,69 @@
+{
+  "case_id": "c041",
+  "file": "c041.pdf",
+  "category": "clean",
+  "layout": "boxed",
+  "date_format": "dmy_dot",
+  "description": "clean digital invoice",
+  "expected": {
+    "status": "auto_approved",
+    "reasons": []
+  },
+  "fields": {
+    "document_type": "invoice",
+    "vendor_name": "Greenfield Facility Services LLC",
+    "vendor_tax_id": "ZZ400500600",
+    "vendor_address": "220 Dummy Avenue, Placeville",
+    "customer_name": "Sample Buyer Ltd",
+    "customer_tax_id": "ZZ900800700",
+    "invoice_number": "GFS-00594",
+    "po_number": null,
+    "invoice_date": "2026-03-14",
+    "due_date": "2026-03-28",
+    "currency": "EUR",
+    "subtotal": "5839.07",
+    "tax_amount": "291.95",
+    "total": "6131.02",
+    "tax_breakdown": [
+      {
+        "rate_percent": "5",
+        "base": "5839.07",
+        "amount": "291.95"
+      }
+    ],
+    "line_items": [
+      {
+        "description": "Office cleaning, monthly",
+        "quantity": "11",
+        "unit_price": "248.11",
+        "amount": "2729.21"
+      },
+      {
+        "description": "Office cleaning, monthly",
+        "quantity": "6",
+        "unit_price": "115.86",
+        "amount": "695.16"
+      },
+      {
+        "description": "Window cleaning",
+        "quantity": "12",
+        "unit_price": "169.02",
+        "amount": "2028.24"
+      },
+      {
+        "description": "HVAC filter replacement",
+        "quantity": "6",
+        "unit_price": "64.41",
+        "amount": "386.46"
+      }
+    ]
+  },
+  "printed": {
+    "invoice_number": "GFS-00594",
+    "invoice_date": "14.03.2026",
+    "due_date": "28.03.2026",
+    "subtotal": "EUR 5,839.07",
+    "tax_amount": "EUR 291.95",
+    "total": "EUR 6,131.02"
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "case_id": "c059",
+  "file": "c059.pdf",
+  "category": "clean",
+  "layout": "boxed",
+  "date_format": "iso",
+  "description": "clean digital invoice",
+  "expected": {
+    "status": "auto_approved",
+    "reasons": []
+  },
+  "fields": {
+    "document_type": "invoice",
+    "vendor_name": "Harbor Lane Catering Ltd",
+    "vendor_tax_id": "ZZ500600700",
+    "vendor_address": "3 Fictional Quay, Portsample",
+    "customer_name": "Sample Buyer Ltd",
+    "customer_tax_id": "ZZ900800700",
+    "invoice_number": "HLC-6268",
+    "po_number": "PO-75371",
+    "invoice_date": "2026-03-21",
+    "due_date": "2026-04-04",
+    "currency": "USD",
+    "subtotal": "2535.00",
+    "tax_amount": "202.80",
+    "total": "2737.80",
+    "tax_breakdown": [
+      {
+        "rate_percent": "8",
+        "base": "2535.00",
+        "amount": "202.80"
+      }
+    ],
+    "line_items": [
+      {
+        "description": "Meeting room snacks",
+        "quantity": "12",
+        "unit_price": "211.25",
+        "amount": "2535.00"
+      }
+    ]
+  },
+  "printed": {
+    "invoice_number": "HLC-6268",
+    "invoice_date": "2026-03-21",
+    "due_date": "2026-04-04",
+    "subtotal": "USD 2,535.00",
+    "tax_amount": "USD 202.80",
+    "total": "USD 2,737.80"
+  }
+}

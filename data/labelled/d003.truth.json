@@ -1,0 +1,77 @@
+{
+  "case_id": "d003",
+  "file": "d003.jpg",
+  "category": "degraded",
+  "layout": "compact",
+  "date_format": "dmy_dot",
+  "description": "degraded scan (jpg)",
+  "expected": {
+    "status": "auto_approved",
+    "reasons": []
+  },
+  "fields": {
+    "document_type": "invoice",
+    "vendor_name": "Bluepeak Logistics GmbH",
+    "vendor_tax_id": "ZZ200300400",
+    "vendor_address": "4 Sample Allee, Exampleburg",
+    "customer_name": "Sample Buyer Ltd",
+    "customer_tax_id": "ZZ900800700",
+    "invoice_number": "BLP-2026-0922",
+    "po_number": null,
+    "invoice_date": "2026-08-15",
+    "due_date": "2026-08-29",
+    "currency": "USD",
+    "subtotal": "2604.77",
+    "tax_amount": "208.38",
+    "total": "2813.15",
+    "tax_breakdown": [
+      {
+        "rate_percent": "8",
+        "base": "2604.77",
+        "amount": "208.38"
+      }
+    ],
+    "line_items": [
+      {
+        "description": "Express courier run",
+        "quantity": "11",
+        "unit_price": "134.53",
+        "amount": "1479.83"
+      },
+      {
+        "description": "Warehouse storage, per pallet-week",
+        "quantity": "11",
+        "unit_price": "79.43",
+        "amount": "873.73"
+      },
+      {
+        "description": "Pallet transport, regional",
+        "quantity": "1",
+        "unit_price": "144.25",
+        "amount": "144.25"
+      },
+      {
+        "description": "Pallet transport, regional",
+        "quantity": "7",
+        "unit_price": "15.28",
+        "amount": "106.96"
+      }
+    ]
+  },
+  "printed": {
+    "invoice_number": "BLP-2026-0922",
+    "invoice_date": "15.08.2026",
+    "due_date": "29.08.2026",
+    "subtotal": "2,604.77",
+    "tax_amount": "208.38",
+    "total": "2,813.15"
+  },
+  "degrade": {
+    "angle": -0.92,
+    "blur": 0.69,
+    "noise": 7.9,
+    "jpeg": 61,
+    "shadow": 0.2,
+    "dpi": 150
+  }
+}

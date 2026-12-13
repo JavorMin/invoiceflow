@@ -1,0 +1,57 @@
+{
+  "case_id": "c019",
+  "file": "c019.pdf",
+  "category": "clean",
+  "layout": "classic",
+  "date_format": "iso",
+  "description": "clean digital invoice",
+  "expected": {
+    "status": "auto_approved",
+    "reasons": []
+  },
+  "fields": {
+    "document_type": "invoice",
+    "vendor_name": "Cobalt Print & Paper Ltd",
+    "vendor_tax_id": "ZZ300400500",
+    "vendor_address": "8 Mock Lane, Testford",
+    "customer_name": "Sample Buyer Ltd",
+    "customer_tax_id": "ZZ900800700",
+    "invoice_number": "CPP/26/7568",
+    "po_number": "PO-18485",
+    "invoice_date": "2026-07-29",
+    "due_date": "2026-08-28",
+    "currency": "EUR",
+    "subtotal": "1787.76",
+    "tax_amount": "89.39",
+    "total": "1877.15",
+    "tax_breakdown": [
+      {
+        "rate_percent": "5",
+        "base": "1787.76",
+        "amount": "89.39"
+      }
+    ],
+    "line_items": [
+      {
+        "description": "Poster A2, matt",
+        "quantity": "7",
+        "unit_price": "221.80",
+        "amount": "1552.60"
+      },
+      {
+        "description": "Binding service",
+        "quantity": "2",
+        "unit_price": "117.58",
+        "amount": "235.16"
+      }
+    ]
+  },
+  "printed": {
+    "invoice_number": "CPP/26/7568",
+    "invoice_date": "2026-07-29",
+    "due_date": "2026-08-28",
+    "subtotal": "\u20ac1,787.76",
+    "tax_amount": "\u20ac89.39",
+    "total": "\u20ac1,877.15"
+  }
+}

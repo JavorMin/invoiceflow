@@ -1,0 +1,65 @@
+{
+  "case_id": "d013",
+  "file": "d013.jpg",
+  "category": "degraded",
+  "layout": "classic",
+  "date_format": "iso",
+  "description": "degraded scan (jpg)",
+  "expected": {
+    "status": "auto_approved",
+    "reasons": []
+  },
+  "fields": {
+    "document_type": "invoice",
+    "vendor_name": "Ironclad IT Solutions Inc",
+    "vendor_tax_id": "ZZ600700800",
+    "vendor_address": "77 Example Parkway, Codeville",
+    "customer_name": "Sample Buyer Ltd",
+    "customer_tax_id": "ZZ900800700",
+    "invoice_number": "IIT-8779",
+    "po_number": null,
+    "invoice_date": "2026-07-10",
+    "due_date": "2026-08-09",
+    "currency": "EUR",
+    "subtotal": "1423.60",
+    "tax_amount": "128.12",
+    "total": "1551.72",
+    "tax_breakdown": [
+      {
+        "rate_percent": "9",
+        "base": "1423.60",
+        "amount": "128.12"
+      }
+    ],
+    "line_items": [
+      {
+        "description": "Network switch, 24 port",
+        "quantity": "10",
+        "unit_price": "99.67",
+        "amount": "996.70"
+      },
+      {
+        "description": "Backup service, monthly",
+        "quantity": "6",
+        "unit_price": "71.15",
+        "amount": "426.90"
+      }
+    ]
+  },
+  "printed": {
+    "invoice_number": "IIT-8779",
+    "invoice_date": "2026-07-10",
+    "due_date": "2026-08-09",
+    "subtotal": "\u20ac1,423.60",
+    "tax_amount": "\u20ac128.12",
+    "total": "\u20ac1,551.72"
+  },
+  "degrade": {
+    "angle": -0.01,
+    "blur": 0.42,
+    "noise": 4.8,
+    "jpeg": 46,
+    "shadow": 0.18,
+    "dpi": 200
+  }
+}

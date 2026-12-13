@@ -1,0 +1,77 @@
+{
+  "case_id": "d002",
+  "file": "d002.jpg",
+  "category": "degraded",
+  "layout": "modern",
+  "date_format": "mdy_text",
+  "description": "degraded scan (jpg)",
+  "expected": {
+    "status": "auto_approved",
+    "reasons": []
+  },
+  "fields": {
+    "document_type": "invoice",
+    "vendor_name": "Cobalt Print & Paper Ltd",
+    "vendor_tax_id": "ZZ300400500",
+    "vendor_address": "8 Mock Lane, Testford",
+    "customer_name": "Sample Buyer Ltd",
+    "customer_tax_id": "ZZ900800700",
+    "invoice_number": "CPP/26/2845",
+    "po_number": "PO-30209",
+    "invoice_date": "2026-09-09",
+    "due_date": "2026-09-23",
+    "currency": "USD",
+    "subtotal": "2487.94",
+    "tax_amount": "149.28",
+    "total": "2637.22",
+    "tax_breakdown": [
+      {
+        "rate_percent": "6",
+        "base": "2487.94",
+        "amount": "149.28"
+      }
+    ],
+    "line_items": [
+      {
+        "description": "Binding service",
+        "quantity": "10",
+        "unit_price": "60.53",
+        "amount": "605.30"
+      },
+      {
+        "description": "Poster A2, matt",
+        "quantity": "2",
+        "unit_price": "57.08",
+        "amount": "114.16"
+      },
+      {
+        "description": "Brochure print run, A5",
+        "quantity": "2",
+        "unit_price": "107.34",
+        "amount": "214.68"
+      },
+      {
+        "description": "Binding service",
+        "quantity": "10",
+        "unit_price": "155.38",
+        "amount": "1553.80"
+      }
+    ]
+  },
+  "printed": {
+    "invoice_number": "CPP/26/2845",
+    "invoice_date": "September 9, 2026",
+    "due_date": "September 23, 2026",
+    "subtotal": "2,487.94 USD",
+    "tax_amount": "149.28 USD",
+    "total": "2,637.22 USD"
+  },
+  "degrade": {
+    "angle": -1.49,
+    "blur": 0.75,
+    "noise": 3.3,
+    "jpeg": 73,
+    "shadow": 0.23,
+    "dpi": 150
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "case_id": "c020",
+  "file": "c020.pdf",
+  "category": "clean",
+  "layout": "modern",
+  "date_format": "dmy_text",
+  "description": "clean digital invoice",
+  "expected": {
+    "status": "auto_approved",
+    "reasons": []
+  },
+  "fields": {
+    "document_type": "invoice",
+    "vendor_name": "Harbor Lane Catering Ltd",
+    "vendor_tax_id": "ZZ500600700",
+    "vendor_address": "3 Fictional Quay, Portsample",
+    "customer_name": "Sample Buyer Ltd",
+    "customer_tax_id": "ZZ900800700",
+    "invoice_number": "HLC-2976",
+    "po_number": "PO-23948",
+    "invoice_date": "2026-01-28",
+    "due_date": "2026-02-11",
+    "currency": "EUR",
+    "subtotal": "2320.99",
+    "tax_amount": "116.05",
+    "total": "2437.04",
+    "tax_breakdown": [
+      {
+        "rate_percent": "5",
+        "base": "2320.99",
+        "amount": "116.05"
+      }
+    ],
+    "line_items": [
+      {
+        "description": "Lunch platter, 10 people",
+        "quantity": "4",
+        "unit_price": "105.69",
+        "amount": "422.76"
+      },
+      {
+        "description": "Fruit basket",
+        "quantity": "5",
+        "unit_price": "159.99",
+        "amount": "799.95"
+      },
+      {
+        "description": "Lunch platter, 10 people",
+        "quantity": "4",
+        "unit_price": "171.91",
+        "amount": "687.64"
+      },
+      {
+        "description": "Lunch platter, 10 people",
+        "quantity": "4",
+        "unit_price": "102.66",
+        "amount": "410.64"
+      }
+    ]
+  },
+  "printed": {
+    "invoice_number": "HLC-2976",
+    "invoice_date": "28 Jan 2026",
+    "due_date": "11 Feb 2026",
+    "subtotal": "2,320.99 EUR",
+    "tax_amount": "116.05 EUR",
+    "total": "2,437.04 EUR"
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "case_id": "d008",
+  "file": "d008.png",
+  "category": "degraded",
+  "layout": "modern",
+  "date_format": "mdy_text",
+  "description": "degraded scan (png)",
+  "expected": {
+    "status": "auto_approved",
+    "reasons": []
+  },
+  "fields": {
+    "document_type": "invoice",
+    "vendor_name": "Juniper Cleaning Co",
+    "vendor_tax_id": "ZZ700800900",
+    "vendor_address": "15 Specimen Road, Mocktown",
+    "customer_name": "Sample Buyer Ltd",
+    "customer_tax_id": "ZZ900800700",
+    "invoice_number": "JCC-2026-467",
+    "po_number": null,
+    "invoice_date": "2026-05-07",
+    "due_date": "2026-05-21",
+    "currency": "USD",
+    "subtotal": "5318.66",
+    "tax_amount": "319.12",
+    "total": "5637.78",
+    "tax_breakdown": [
+      {
+        "rate_percent": "6",
+        "base": "5318.66",
+        "amount": "319.12"
+      }
+    ],
+    "line_items": [
+      {
+        "description": "Floor polishing",
+        "quantity": "7",
+        "unit_price": "281.76",
+        "amount": "1972.32"
+      },
+      {
+        "description": "Deep clean, kitchen",
+        "quantity": "4",
+        "unit_price": "201.43",
+        "amount": "805.72"
+      },
+      {
+        "description": "Deep clean, kitchen",
+        "quantity": "8",
+        "unit_price": "257.78",
+        "amount": "2062.24"
+      },
+      {
+        "description": "Deep clean, kitchen",
+        "quantity": "6",
+        "unit_price": "79.73",
+        "amount": "478.38"
+      }
+    ]
+  },
+  "printed": {
+    "invoice_number": "JCC-2026-467",
+    "invoice_date": "May 7, 2026",
+    "due_date": "May 21, 2026",
+    "subtotal": "5,318.66 USD",
+    "tax_amount": "319.12 USD",
+    "total": "5,637.78 USD"
+  },
+  "degrade": {
+    "angle": 1.59,
+    "blur": 0.56,
+    "noise": 8.5,
+    "jpeg": 70,
+    "shadow": 0.2,
+    "dpi": 150
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "case_id": "d025",
+  "file": "d025.jpg",
+  "category": "degraded",
+  "layout": "classic",
+  "date_format": "iso",
+  "description": "sideways phone photo (rotated 90 degrees)",
+  "expected": {
+    "status": "auto_approved",
+    "reasons": []
+  },
+  "fields": {
+    "document_type": "invoice",
+    "vendor_name": "Harbor Lane Catering Ltd",
+    "vendor_tax_id": "ZZ500600700",
+    "vendor_address": "3 Fictional Quay, Portsample",
+    "customer_name": "Sample Buyer Ltd",
+    "customer_tax_id": "ZZ900800700",
+    "invoice_number": "HLC-8106",
+    "po_number": null,
+    "invoice_date": "2026-09-26",
+    "due_date": "2026-10-26",
+    "currency": "EUR",
+    "subtotal": "1957.20",
+    "tax_amount": "97.86",
+    "total": "2055.06",
+    "tax_breakdown": [
+      {
+        "rate_percent": "5",
+        "base": "1957.20",
+        "amount": "97.86"
+      }
+    ],
+    "line_items": [
+      {
+        "description": "Meeting room snacks",
+        "quantity": "9",
+        "unit_price": "121.40",
+        "amount": "1092.60"
+      },
+      {
+        "description": "Lunch platter, 10 people",
+        "quantity": "12",
+        "unit_price": "72.05",
+        "amount": "864.60"
+      }
+    ]
+  },
+  "printed": {
+    "invoice_number": "HLC-8106",
+    "invoice_date": "2026-09-26",
+    "due_date": "2026-10-26",
+    "subtotal": "\u20ac1,957.20",
+    "tax_amount": "\u20ac97.86",
+    "total": "\u20ac2,055.06"
+  },
+  "degrade": {
+    "angle": 90,
+    "blur": 0.86,
+    "noise": 4.6,
+    "jpeg": 67,
+    "shadow": 0.12,
+    "dpi": 150
+  }
+}

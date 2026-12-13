@@ -1,0 +1,57 @@
+{
+  "case_id": "c050",
+  "file": "c050.pdf",
+  "category": "clean",
+  "layout": "modern",
+  "date_format": "iso",
+  "description": "clean digital invoice",
+  "expected": {
+    "status": "auto_approved",
+    "reasons": []
+  },
+  "fields": {
+    "document_type": "invoice",
+    "vendor_name": "Acme Supplies Ltd",
+    "vendor_tax_id": "ZZ100200300",
+    "vendor_address": "12 Placeholder Road, Sampletown",
+    "customer_name": "Sample Buyer Ltd",
+    "customer_tax_id": "ZZ900800700",
+    "invoice_number": "INV-3709",
+    "po_number": "PO-48518",
+    "invoice_date": "2026-07-20",
+    "due_date": "2026-08-03",
+    "currency": "EUR",
+    "subtotal": "1391.77",
+    "tax_amount": "278.35",
+    "total": "1670.12",
+    "tax_breakdown": [
+      {
+        "rate_percent": "20",
+        "base": "1391.77",
+        "amount": "278.35"
+      }
+    ],
+    "line_items": [
+      {
+        "description": "Toner cartridge, black",
+        "quantity": "6",
+        "unit_price": "182.92",
+        "amount": "1097.52"
+      },
+      {
+        "description": "Toner cartridge, black",
+        "quantity": "11",
+        "unit_price": "26.75",
+        "amount": "294.25"
+      }
+    ]
+  },
+  "printed": {
+    "invoice_number": "INV-3709",
+    "invoice_date": "2026-07-20",
+    "due_date": "2026-08-03",
+    "subtotal": "1,391.77 EUR",
+    "tax_amount": "278.35 EUR",
+    "total": "1,670.12 EUR"
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "case_id": "c042",
+  "file": "c042.pdf",
+  "category": "clean",
+  "layout": "minimal",
+  "date_format": "dmy_text",
+  "description": "clean digital invoice with two VAT rates",
+  "expected": {
+    "status": "auto_approved",
+    "reasons": []
+  },
+  "fields": {
+    "document_type": "invoice",
+    "vendor_name": "Greenfield Facility Services LLC",
+    "vendor_tax_id": "ZZ400500600",
+    "vendor_address": "220 Dummy Avenue, Placeville",
+    "customer_name": "Sample Buyer Ltd",
+    "customer_tax_id": "ZZ900800700",
+    "invoice_number": "GFS-00705",
+    "po_number": null,
+    "invoice_date": "2026-08-24",
+    "due_date": "2026-09-07",
+    "currency": "EUR",
+    "subtotal": "1008.60",
+    "tax_amount": "201.72",
+    "total": "1210.32",
+    "tax_breakdown": [
+      {
+        "rate_percent": "20",
+        "base": "1008.60",
+        "amount": "201.72"
+      }
+    ],
+    "line_items": [
+      {
+        "description": "Office cleaning, monthly",
+        "quantity": "4",
+        "unit_price": "252.15",
+        "amount": "1008.60"
+      }
+    ]
+  },
+  "printed": {
+    "invoice_number": "GFS-00705",
+    "invoice_date": "24 Aug 2026",
+    "due_date": "7 Sep 2026",
+    "subtotal": "1,008.60",
+    "tax_amount": "201.72",
+    "total": "1,210.32"
+  }
+}

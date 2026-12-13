@@ -1,0 +1,77 @@
+{
+  "case_id": "d005",
+  "file": "d005.pdf",
+  "category": "degraded",
+  "layout": "boxed",
+  "date_format": "dmy_text",
+  "description": "degraded scan (pdf)",
+  "expected": {
+    "status": "auto_approved",
+    "reasons": []
+  },
+  "fields": {
+    "document_type": "invoice",
+    "vendor_name": "Juniper Cleaning Co",
+    "vendor_tax_id": "ZZ700800900",
+    "vendor_address": "15 Specimen Road, Mocktown",
+    "customer_name": "Sample Buyer Ltd",
+    "customer_tax_id": "ZZ900800700",
+    "invoice_number": "JCC-2026-266",
+    "po_number": null,
+    "invoice_date": "2026-02-16",
+    "due_date": "2026-03-18",
+    "currency": "USD",
+    "subtotal": "4524.67",
+    "tax_amount": "271.48",
+    "total": "4796.15",
+    "tax_breakdown": [
+      {
+        "rate_percent": "6",
+        "base": "4524.67",
+        "amount": "271.48"
+      }
+    ],
+    "line_items": [
+      {
+        "description": "Deep clean, kitchen",
+        "quantity": "5",
+        "unit_price": "225.76",
+        "amount": "1128.80"
+      },
+      {
+        "description": "Sanitary supplies",
+        "quantity": "10",
+        "unit_price": "236.14",
+        "amount": "2361.40"
+      },
+      {
+        "description": "Deep clean, kitchen",
+        "quantity": "11",
+        "unit_price": "62.09",
+        "amount": "682.99"
+      },
+      {
+        "description": "Carpet shampoo",
+        "quantity": "6",
+        "unit_price": "58.58",
+        "amount": "351.48"
+      }
+    ]
+  },
+  "printed": {
+    "invoice_number": "JCC-2026-266",
+    "invoice_date": "16 Feb 2026",
+    "due_date": "18 Mar 2026",
+    "subtotal": "USD 4,524.67",
+    "tax_amount": "USD 271.48",
+    "total": "USD 4,796.15"
+  },
+  "degrade": {
+    "angle": 1.05,
+    "blur": 0.39,
+    "noise": 7.4,
+    "jpeg": 78,
+    "shadow": 0.09,
+    "dpi": 150
+  }
+}

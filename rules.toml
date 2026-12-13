@@ -1,0 +1,15 @@
+# Thresholds for the deterministic validation rules V01-V16 (one place, read by invoiceflow/config.py).
+# Moving any of these moves the touchless rate and the error rate: re-run `uv run python -m invoiceflow.eval`.
+
+critical_fields = ["vendor_name", "invoice_number", "invoice_date", "currency", "subtotal", "tax_amount", "total"]
+required_fields = ["vendor_name", "invoice_number", "invoice_date", "total", "currency"]   # V01
+
+arithmetic_tolerance = "0.02"      # V02/V03/V04, in currency units
+high_value_threshold = "10000"     # V13: totals above this are always reviewed
+ocr_min_confidence = 0.80          # V14: mean word confidence of the worst OCR page
+ocr_min_words = 20                 # V14: an unreadable scan yields a handful of words read with high confidence,
+                                   #      so confidence alone cannot catch it (measured on x005: 1 word at 0.998)
+max_age_days = 730                 # V07: older invoices get a warning
+vendor_match_exact = 95            # V10: rapidfuzz score >= this -> known vendor
+vendor_match_near = 80             # V10: score in [near, exact) -> near-miss of a known vendor (look-alike)
+reference_date = ""                # V07 "today"; empty = the real date. The eval uses the dataset's manifest date.

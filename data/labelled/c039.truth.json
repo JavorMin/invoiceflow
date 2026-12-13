@@ -1,0 +1,51 @@
+{
+  "case_id": "c039",
+  "file": "c039.pdf",
+  "category": "clean",
+  "layout": "compact",
+  "date_format": "dmy_dot",
+  "description": "clean digital invoice",
+  "expected": {
+    "status": "auto_approved",
+    "reasons": []
+  },
+  "fields": {
+    "document_type": "invoice",
+    "vendor_name": "Cobalt Print & Paper Ltd",
+    "vendor_tax_id": "ZZ300400500",
+    "vendor_address": "8 Mock Lane, Testford",
+    "customer_name": "Sample Buyer Ltd",
+    "customer_tax_id": "ZZ900800700",
+    "invoice_number": "CPP/26/8016",
+    "po_number": "PO-82652",
+    "invoice_date": "2026-01-21",
+    "due_date": "2026-02-04",
+    "currency": "USD",
+    "subtotal": "733.60",
+    "tax_amount": "51.35",
+    "total": "784.95",
+    "tax_breakdown": [
+      {
+        "rate_percent": "7",
+        "base": "733.60",
+        "amount": "51.35"
+      }
+    ],
+    "line_items": [
+      {
+        "description": "Binding service",
+        "quantity": "10",
+        "unit_price": "73.36",
+        "amount": "733.60"
+      }
+    ]
+  },
+  "printed": {
+    "invoice_number": "CPP/26/8016",
+    "invoice_date": "21.01.2026",
+    "due_date": "04.02.2026",
+    "subtotal": "733.60",
+    "tax_amount": "51.35",
+    "total": "784.95"
+  }
+}

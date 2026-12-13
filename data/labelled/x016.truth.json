@@ -1,0 +1,59 @@
+{
+  "case_id": "x016",
+  "file": "x016.pdf",
+  "category": "adversarial",
+  "layout": "classic",
+  "date_format": "iso",
+  "description": "tax amount is not base x rate (total is consistent with the wrong tax)",
+  "expected": {
+    "status": "needs_review",
+    "reasons": [
+      "V04"
+    ]
+  },
+  "fields": {
+    "document_type": "invoice",
+    "vendor_name": "Harbor Lane Catering Ltd",
+    "vendor_tax_id": "ZZ500600700",
+    "vendor_address": "3 Fictional Quay, Portsample",
+    "customer_name": "Sample Buyer Ltd",
+    "customer_tax_id": "ZZ900800700",
+    "invoice_number": "HLC-1517",
+    "po_number": null,
+    "invoice_date": "2026-07-03",
+    "due_date": "2026-07-17",
+    "currency": "EUR",
+    "subtotal": "1566.00",
+    "tax_amount": "281.88",
+    "total": "1847.88",
+    "tax_breakdown": [
+      {
+        "rate_percent": "20",
+        "base": "1566.00",
+        "amount": "281.88"
+      }
+    ],
+    "line_items": [
+      {
+        "description": "Meeting room snacks",
+        "quantity": "6",
+        "unit_price": "202.75",
+        "amount": "1216.50"
+      },
+      {
+        "description": "Lunch platter, 10 people",
+        "quantity": "10",
+        "unit_price": "34.95",
+        "amount": "349.50"
+      }
+    ]
+  },
+  "printed": {
+    "invoice_number": "HLC-1517",
+    "invoice_date": "2026-07-03",
+    "due_date": "2026-07-17",
+    "subtotal": "\u20ac1,566.00",
+    "tax_amount": "\u20ac281.88",
+    "total": "\u20ac1,847.88"
+  }
+}

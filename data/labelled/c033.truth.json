@@ -1,0 +1,69 @@
+{
+  "case_id": "c033",
+  "file": "c033.pdf",
+  "category": "clean",
+  "layout": "compact",
+  "date_format": "dmy_dot",
+  "description": "clean digital invoice",
+  "expected": {
+    "status": "auto_approved",
+    "reasons": []
+  },
+  "fields": {
+    "document_type": "invoice",
+    "vendor_name": "Greenfield Facility Services LLC",
+    "vendor_tax_id": "ZZ400500600",
+    "vendor_address": "220 Dummy Avenue, Placeville",
+    "customer_name": "Sample Buyer Ltd",
+    "customer_tax_id": "ZZ900800700",
+    "invoice_number": "GFS-00568",
+    "po_number": null,
+    "invoice_date": "2026-01-24",
+    "due_date": "2026-02-07",
+    "currency": "USD",
+    "subtotal": "5393.91",
+    "tax_amount": "377.57",
+    "total": "5771.48",
+    "tax_breakdown": [
+      {
+        "rate_percent": "7",
+        "base": "5393.91",
+        "amount": "377.57"
+      }
+    ],
+    "line_items": [
+      {
+        "description": "Office cleaning, monthly",
+        "quantity": "3",
+        "unit_price": "17.81",
+        "amount": "53.43"
+      },
+      {
+        "description": "Waste collection",
+        "quantity": "10",
+        "unit_price": "293.44",
+        "amount": "2934.40"
+      },
+      {
+        "description": "Waste collection",
+        "quantity": "2",
+        "unit_price": "157.17",
+        "amount": "314.34"
+      },
+      {
+        "description": "Office cleaning, monthly",
+        "quantity": "7",
+        "unit_price": "298.82",
+        "amount": "2091.74"
+      }
+    ]
+  },
+  "printed": {
+    "invoice_number": "GFS-00568",
+    "invoice_date": "24.01.2026",
+    "due_date": "07.02.2026",
+    "subtotal": "5,393.91",
+    "tax_amount": "377.57",
+    "total": "5,771.48"
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "case_id": "d011",
+  "file": "d011.jpg",
+  "category": "degraded",
+  "layout": "boxed",
+  "date_format": "iso",
+  "description": "degraded scan (jpg)",
+  "expected": {
+    "status": "auto_approved",
+    "reasons": []
+  },
+  "fields": {
+    "document_type": "invoice",
+    "vendor_name": "Acme Supplies Ltd",
+    "vendor_tax_id": "ZZ100200300",
+    "vendor_address": "12 Placeholder Road, Sampletown",
+    "customer_name": "Sample Buyer Ltd",
+    "customer_tax_id": "ZZ900800700",
+    "invoice_number": "INV-0665",
+    "po_number": "PO-18287",
+    "invoice_date": "2026-01-29",
+    "due_date": "2026-02-12",
+    "currency": "EUR",
+    "subtotal": "5414.10",
+    "tax_amount": "1082.82",
+    "total": "6496.92",
+    "tax_breakdown": [
+      {
+        "rate_percent": "20",
+        "base": "5414.10",
+        "amount": "1082.82"
+      }
+    ],
+    "line_items": [
+      {
+        "description": "Archive boxes, pack of 10",
+        "quantity": "11",
+        "unit_price": "173.10",
+        "amount": "1904.10"
+      },
+      {
+        "description": "Desk organiser set",
+        "quantity": "10",
+        "unit_price": "83.91",
+        "amount": "839.10"
+      },
+      {
+        "description": "Toner cartridge, black",
+        "quantity": "5",
+        "unit_price": "294.50",
+        "amount": "1472.50"
+      },
+      {
+        "description": "Desk organiser set",
+        "quantity": "4",
+        "unit_price": "299.60",
+        "amount": "1198.40"
+      }
+    ]
+  },
+  "printed": {
+    "invoice_number": "INV-0665",
+    "invoice_date": "2026-01-29",
+    "due_date": "2026-02-12",
+    "subtotal": "EUR 5,414.10",
+    "tax_amount": "EUR 1,082.82",
+    "total": "EUR 6,496.92"
+  },
+  "degrade": {
+    "angle": 1.21,
+    "blur": 0.61,
+    "noise": 8.9,
+    "jpeg": 69,
+    "shadow": 0.06,
+    "dpi": 150
+  }
+}

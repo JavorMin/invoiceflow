@@ -1,0 +1,68 @@
+{
+  "case_id": "c035",
+  "file": "c035.pdf",
+  "category": "clean",
+  "layout": "boxed",
+  "date_format": "dmy_text",
+  "description": "clean digital invoice with two VAT rates",
+  "expected": {
+    "status": "auto_approved",
+    "reasons": []
+  },
+  "fields": {
+    "document_type": "invoice",
+    "vendor_name": "Bluepeak Logistics GmbH",
+    "vendor_tax_id": "ZZ200300400",
+    "vendor_address": "4 Sample Allee, Exampleburg",
+    "customer_name": "Sample Buyer Ltd",
+    "customer_tax_id": "ZZ900800700",
+    "invoice_number": "BLP-2026-2972",
+    "po_number": null,
+    "invoice_date": "2026-04-30",
+    "due_date": "2026-05-30",
+    "currency": "EUR",
+    "subtotal": "4910.83",
+    "tax_amount": "944.67",
+    "total": "5855.50",
+    "tax_breakdown": [
+      {
+        "rate_percent": "20",
+        "base": "4660.83",
+        "amount": "932.17"
+      },
+      {
+        "rate_percent": "5",
+        "base": "250.00",
+        "amount": "12.50"
+      }
+    ],
+    "line_items": [
+      {
+        "description": "Express courier run",
+        "quantity": "11",
+        "unit_price": "113.25",
+        "amount": "1245.75"
+      },
+      {
+        "description": "Pallet transport, regional",
+        "quantity": "5",
+        "unit_price": "50.00",
+        "amount": "250.00"
+      },
+      {
+        "description": "Warehouse storage, per pallet-week",
+        "quantity": "12",
+        "unit_price": "284.59",
+        "amount": "3415.08"
+      }
+    ]
+  },
+  "printed": {
+    "invoice_number": "BLP-2026-2972",
+    "invoice_date": "30 Apr 2026",
+    "due_date": "30 May 2026",
+    "subtotal": "EUR 4,910.83",
+    "tax_amount": "EUR 944.67",
+    "total": "EUR 5,855.50"
+  }
+}

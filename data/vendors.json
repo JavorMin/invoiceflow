@@ -1,0 +1,45 @@
+[
+  {
+    "name": "Acme Supplies Ltd",
+    "tax_id": "ZZ100200300",
+    "aliases": [
+      "Acme Supplies Limited",
+      "ACME Supplies"
+    ]
+  },
+  {
+    "name": "Bluepeak Logistics GmbH",
+    "tax_id": "ZZ200300400",
+    "aliases": []
+  },
+  {
+    "name": "Cobalt Print & Paper Ltd",
+    "tax_id": "ZZ300400500",
+    "aliases": []
+  },
+  {
+    "name": "Greenfield Facility Services LLC",
+    "tax_id": "ZZ400500600",
+    "aliases": []
+  },
+  {
+    "name": "Harbor Lane Catering Ltd",
+    "tax_id": "ZZ500600700",
+    "aliases": []
+  },
+  {
+    "name": "Ironclad IT Solutions Inc",
+    "tax_id": "ZZ600700800",
+    "aliases": []
+  },
+  {
+    "name": "Juniper Cleaning Co",
+    "tax_id": "ZZ700800900",
+    "aliases": []
+  },
+  {
+    "name": "Kestrel Electrical Supplies Ltd",
+    "tax_id": "ZZ800900100",
+    "aliases": []
+  }
+]

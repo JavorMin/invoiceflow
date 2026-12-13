@@ -1,0 +1,65 @@
+{
+  "case_id": "x001",
+  "file": "x001.pdf",
+  "category": "adversarial",
+  "layout": "classic",
+  "date_format": "iso",
+  "description": "total does not equal subtotal + tax (off by 10.00)",
+  "expected": {
+    "status": "needs_review",
+    "reasons": [
+      "V02"
+    ]
+  },
+  "fields": {
+    "document_type": "invoice",
+    "vendor_name": "Acme Supplies Ltd",
+    "vendor_tax_id": "ZZ100200300",
+    "vendor_address": "12 Placeholder Road, Sampletown",
+    "customer_name": "Sample Buyer Ltd",
+    "customer_tax_id": "ZZ900800700",
+    "invoice_number": "INV-6122",
+    "po_number": null,
+    "invoice_date": "2026-04-20",
+    "due_date": "2026-05-20",
+    "currency": "USD",
+    "subtotal": "2199.98",
+    "tax_amount": "154.00",
+    "total": "2363.98",
+    "tax_breakdown": [
+      {
+        "rate_percent": "7",
+        "base": "2199.98",
+        "amount": "154.00"
+      }
+    ],
+    "line_items": [
+      {
+        "description": "Archive boxes, pack of 10",
+        "quantity": "2",
+        "unit_price": "284.59",
+        "amount": "569.18"
+      },
+      {
+        "description": "A4 copier paper, box",
+        "quantity": "2",
+        "unit_price": "210.50",
+        "amount": "421.00"
+      },
+      {
+        "description": "Archive boxes, pack of 10",
+        "quantity": "10",
+        "unit_price": "120.98",
+        "amount": "1209.80"
+      }
+    ]
+  },
+  "printed": {
+    "invoice_number": "INV-6122",
+    "invoice_date": "2026-04-20",
+    "due_date": "2026-05-20",
+    "subtotal": "$2,199.98",
+    "tax_amount": "$154.00",
+    "total": "$2,363.98"
+  }
+}

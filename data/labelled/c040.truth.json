@@ -1,0 +1,69 @@
+{
+  "case_id": "c040",
+  "file": "c040.pdf",
+  "category": "clean",
+  "layout": "letter",
+  "date_format": "mdy_text",
+  "description": "clean digital invoice",
+  "expected": {
+    "status": "auto_approved",
+    "reasons": []
+  },
+  "fields": {
+    "document_type": "invoice",
+    "vendor_name": "Harbor Lane Catering Ltd",
+    "vendor_tax_id": "ZZ500600700",
+    "vendor_address": "3 Fictional Quay, Portsample",
+    "customer_name": "Sample Buyer Ltd",
+    "customer_tax_id": "ZZ900800700",
+    "invoice_number": "HLC-1026",
+    "po_number": "PO-53313",
+    "invoice_date": "2026-02-07",
+    "due_date": "2026-02-21",
+    "currency": "EUR",
+    "subtotal": "2356.43",
+    "tax_amount": "471.29",
+    "total": "2827.72",
+    "tax_breakdown": [
+      {
+        "rate_percent": "20",
+        "base": "2356.43",
+        "amount": "471.29"
+      }
+    ],
+    "line_items": [
+      {
+        "description": "Fruit basket",
+        "quantity": "4",
+        "unit_price": "170.65",
+        "amount": "682.60"
+      },
+      {
+        "description": "Fruit basket",
+        "quantity": "4",
+        "unit_price": "124.15",
+        "amount": "496.60"
+      },
+      {
+        "description": "Meeting room snacks",
+        "quantity": "11",
+        "unit_price": "72.68",
+        "amount": "799.48"
+      },
+      {
+        "description": "Meeting room snacks",
+        "quantity": "5",
+        "unit_price": "75.55",
+        "amount": "377.75"
+      }
+    ]
+  },
+  "printed": {
+    "invoice_number": "HLC-1026",
+    "invoice_date": "February 7, 2026",
+    "due_date": "February 21, 2026",
+    "subtotal": "\u20ac2,356.43",
+    "tax_amount": "\u20ac471.29",
+    "total": "\u20ac2,827.72"
+  }
+}

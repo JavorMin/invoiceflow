@@ -1,0 +1,14 @@
+{
+  "engine": "easyocr",
+  "device": "torch CUDA (RTX 3080 Ti)",
+  "pages": 10,
+  "word_recall": 0.9386,
+  "word_precision": 0.9777,
+  "key_value_recall": 0.9833,
+  "mean_box_iou": 0.7511,
+  "mean_confidence": 0.8553,
+  "seconds_per_page": 0.674,
+  "init_plus_first_page_s": 15.7,
+  "venv_mb": 4766,
+  "model_cache_mb": 94
+}

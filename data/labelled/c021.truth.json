@@ -1,0 +1,51 @@
+{
+  "case_id": "c021",
+  "file": "c021.pdf",
+  "category": "clean",
+  "layout": "compact",
+  "date_format": "dmy_slash",
+  "description": "clean digital invoice with two VAT rates",
+  "expected": {
+    "status": "auto_approved",
+    "reasons": []
+  },
+  "fields": {
+    "document_type": "invoice",
+    "vendor_name": "Harbor Lane Catering Ltd",
+    "vendor_tax_id": "ZZ500600700",
+    "vendor_address": "3 Fictional Quay, Portsample",
+    "customer_name": "Sample Buyer Ltd",
+    "customer_tax_id": "ZZ900800700",
+    "invoice_number": "HLC-0329",
+    "po_number": null,
+    "invoice_date": "2026-06-19",
+    "due_date": "2026-07-19",
+    "currency": "EUR",
+    "subtotal": "1332.80",
+    "tax_amount": "266.56",
+    "total": "1599.36",
+    "tax_breakdown": [
+      {
+        "rate_percent": "20",
+        "base": "1332.80",
+        "amount": "266.56"
+      }
+    ],
+    "line_items": [
+      {
+        "description": "Meeting room snacks",
+        "quantity": "8",
+        "unit_price": "166.60",
+        "amount": "1332.80"
+      }
+    ]
+  },
+  "printed": {
+    "invoice_number": "HLC-0329",
+    "invoice_date": "19/06/2026",
+    "due_date": "19/07/2026",
+    "subtotal": "1,332.80",
+    "tax_amount": "266.56",
+    "total": "1,599.36"
+  }
+}

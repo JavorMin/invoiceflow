@@ -1,0 +1,57 @@
+{
+  "case_id": "c017",
+  "file": "c017.pdf",
+  "category": "clean",
+  "layout": "boxed",
+  "date_format": "iso",
+  "description": "clean digital invoice",
+  "expected": {
+    "status": "auto_approved",
+    "reasons": []
+  },
+  "fields": {
+    "document_type": "invoice",
+    "vendor_name": "Acme Supplies Ltd",
+    "vendor_tax_id": "ZZ100200300",
+    "vendor_address": "12 Placeholder Road, Sampletown",
+    "customer_name": "Sample Buyer Ltd",
+    "customer_tax_id": "ZZ900800700",
+    "invoice_number": "INV-8255",
+    "po_number": null,
+    "invoice_date": "2026-05-26",
+    "due_date": "2026-06-09",
+    "currency": "USD",
+    "subtotal": "3558.32",
+    "tax_amount": "213.50",
+    "total": "3771.82",
+    "tax_breakdown": [
+      {
+        "rate_percent": "6",
+        "base": "3558.32",
+        "amount": "213.50"
+      }
+    ],
+    "line_items": [
+      {
+        "description": "Toner cartridge, black",
+        "quantity": "7",
+        "unit_price": "297.14",
+        "amount": "2079.98"
+      },
+      {
+        "description": "Desk organiser set",
+        "quantity": "9",
+        "unit_price": "164.26",
+        "amount": "1478.34"
+      }
+    ]
+  },
+  "printed": {
+    "invoice_number": "INV-8255",
+    "invoice_date": "2026-05-26",
+    "due_date": "2026-06-09",
+    "subtotal": "USD 3,558.32",
+    "tax_amount": "USD 213.50",
+    "total": "USD 3,771.82"
+  }
+}

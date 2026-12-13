@@ -1,0 +1,63 @@
+{
+  "case_id": "c053",
+  "file": "c053.pdf",
+  "category": "clean",
+  "layout": "boxed",
+  "date_format": "iso",
+  "description": "clean digital invoice",
+  "expected": {
+    "status": "auto_approved",
+    "reasons": []
+  },
+  "fields": {
+    "document_type": "invoice",
+    "vendor_name": "Ironclad IT Solutions Inc",
+    "vendor_tax_id": "ZZ600700800",
+    "vendor_address": "77 Example Parkway, Codeville",
+    "customer_name": "Sample Buyer Ltd",
+    "customer_tax_id": "ZZ900800700",
+    "invoice_number": "IIT-4701",
+    "po_number": "PO-45606",
+    "invoice_date": "2026-09-28",
+    "due_date": "2026-10-28",
+    "currency": "USD",
+    "subtotal": "1538.30",
+    "tax_amount": "107.68",
+    "total": "1645.98",
+    "tax_breakdown": [
+      {
+        "rate_percent": "7",
+        "base": "1538.30",
+        "amount": "107.68"
+      }
+    ],
+    "line_items": [
+      {
+        "description": "Software licence, annual",
+        "quantity": "1",
+        "unit_price": "277.53",
+        "amount": "277.53"
+      },
+      {
+        "description": "Backup service, monthly",
+        "quantity": "4",
+        "unit_price": "263.51",
+        "amount": "1054.04"
+      },
+      {
+        "description": "Laptop support, per hour",
+        "quantity": "3",
+        "unit_price": "68.91",
+        "amount": "206.73"
+      }
+    ]
+  },
+  "printed": {
+    "invoice_number": "IIT-4701",
+    "invoice_date": "2026-09-28",
+    "due_date": "2026-10-28",
+    "subtotal": "USD 1,538.30",
+    "tax_amount": "USD 107.68",
+    "total": "USD 1,645.98"
+  }
+}

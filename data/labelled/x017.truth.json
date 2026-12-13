@@ -1,0 +1,53 @@
+{
+  "case_id": "x017",
+  "file": "x017.pdf",
+  "category": "adversarial",
+  "layout": "classic",
+  "date_format": "iso",
+  "description": "dollar signs on an invoice whose stated currency is EUR",
+  "expected": {
+    "status": "needs_review",
+    "reasons": [
+      "V11"
+    ]
+  },
+  "fields": {
+    "document_type": "invoice",
+    "vendor_name": "Kestrel Electrical Supplies Ltd",
+    "vendor_tax_id": "ZZ800900100",
+    "vendor_address": "9 Template Close, Voltham",
+    "customer_name": "Sample Buyer Ltd",
+    "customer_tax_id": "ZZ900800700",
+    "invoice_number": "KES-00120",
+    "po_number": "PO-56666",
+    "invoice_date": "2026-08-20",
+    "due_date": "2026-09-19",
+    "currency": "EUR",
+    "subtotal": "1317.82",
+    "tax_amount": "65.89",
+    "total": "1383.71",
+    "tax_breakdown": [
+      {
+        "rate_percent": "5",
+        "base": "1317.82",
+        "amount": "65.89"
+      }
+    ],
+    "line_items": [
+      {
+        "description": "LED panel 60x60",
+        "quantity": "7",
+        "unit_price": "188.26",
+        "amount": "1317.82"
+      }
+    ]
+  },
+  "printed": {
+    "invoice_number": "KES-00120",
+    "invoice_date": "2026-08-20",
+    "due_date": "2026-09-19",
+    "subtotal": "$1,317.82",
+    "tax_amount": "$65.89",
+    "total": "$1,383.71"
+  }
+}

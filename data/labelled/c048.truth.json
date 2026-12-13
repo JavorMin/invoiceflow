@@ -1,0 +1,51 @@
+{
+  "case_id": "c048",
+  "file": "c048.pdf",
+  "category": "clean",
+  "layout": "minimal",
+  "date_format": "dmy_text",
+  "description": "clean digital invoice",
+  "expected": {
+    "status": "auto_approved",
+    "reasons": []
+  },
+  "fields": {
+    "document_type": "invoice",
+    "vendor_name": "Acme Supplies Ltd",
+    "vendor_tax_id": "ZZ100200300",
+    "vendor_address": "12 Placeholder Road, Sampletown",
+    "customer_name": "Sample Buyer Ltd",
+    "customer_tax_id": "ZZ900800700",
+    "invoice_number": "INV-6382",
+    "po_number": "PO-98202",
+    "invoice_date": "2026-06-12",
+    "due_date": "2026-06-26",
+    "currency": "EUR",
+    "subtotal": "587.30",
+    "tax_amount": "117.46",
+    "total": "704.76",
+    "tax_breakdown": [
+      {
+        "rate_percent": "20",
+        "base": "587.30",
+        "amount": "117.46"
+      }
+    ],
+    "line_items": [
+      {
+        "description": "Ballpoint pens, pack of 50",
+        "quantity": "7",
+        "unit_price": "83.90",
+        "amount": "587.30"
+      }
+    ]
+  },
+  "printed": {
+    "invoice_number": "INV-6382",
+    "invoice_date": "12 Jun 2026",
+    "due_date": "26 Jun 2026",
+    "subtotal": "587.30",
+    "tax_amount": "117.46",
+    "total": "704.76"
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "case_id": "c023",
+  "file": "c023.pdf",
+  "category": "clean",
+  "layout": "boxed",
+  "date_format": "dmy_text",
+  "description": "clean digital invoice",
+  "expected": {
+    "status": "auto_approved",
+    "reasons": []
+  },
+  "fields": {
+    "document_type": "invoice",
+    "vendor_name": "Acme Supplies Ltd",
+    "vendor_tax_id": "ZZ100200300",
+    "vendor_address": "12 Placeholder Road, Sampletown",
+    "customer_name": "Sample Buyer Ltd",
+    "customer_tax_id": "ZZ900800700",
+    "invoice_number": "INV-3069",
+    "po_number": null,
+    "invoice_date": "2026-03-19",
+    "due_date": "2026-04-18",
+    "currency": "EUR",
+    "subtotal": "2139.33",
+    "tax_amount": "106.97",
+    "total": "2246.30",
+    "tax_breakdown": [
+      {
+        "rate_percent": "5",
+        "base": "2139.33",
+        "amount": "106.97"
+      }
+    ],
+    "line_items": [
+      {
+        "description": "A4 copier paper, box",
+        "quantity": "2",
+        "unit_price": "267.43",
+        "amount": "534.86"
+      },
+      {
+        "description": "A4 copier paper, box",
+        "quantity": "7",
+        "unit_price": "229.21",
+        "amount": "1604.47"
+      }
+    ]
+  },
+  "printed": {
+    "invoice_number": "INV-3069",
+    "invoice_date": "19 Mar 2026",
+    "due_date": "18 Apr 2026",
+    "subtotal": "EUR 2,139.33",
+    "tax_amount": "EUR 106.97",
+    "total": "EUR 2,246.30"
+  }
+}

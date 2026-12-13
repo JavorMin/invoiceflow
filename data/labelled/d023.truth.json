@@ -1,0 +1,71 @@
+{
+  "case_id": "d023",
+  "file": "d023.jpg",
+  "category": "degraded",
+  "layout": "boxed",
+  "date_format": "dmy_dot",
+  "description": "degraded scan (jpg)",
+  "expected": {
+    "status": "auto_approved",
+    "reasons": []
+  },
+  "fields": {
+    "document_type": "invoice",
+    "vendor_name": "Harbor Lane Catering Ltd",
+    "vendor_tax_id": "ZZ500600700",
+    "vendor_address": "3 Fictional Quay, Portsample",
+    "customer_name": "Sample Buyer Ltd",
+    "customer_tax_id": "ZZ900800700",
+    "invoice_number": "HLC-1106",
+    "po_number": "PO-97351",
+    "invoice_date": "2026-03-19",
+    "due_date": "2026-04-18",
+    "currency": "EUR",
+    "subtotal": "1289.22",
+    "tax_amount": "116.03",
+    "total": "1405.25",
+    "tax_breakdown": [
+      {
+        "rate_percent": "9",
+        "base": "1289.22",
+        "amount": "116.03"
+      }
+    ],
+    "line_items": [
+      {
+        "description": "Lunch platter, 10 people",
+        "quantity": "9",
+        "unit_price": "97.35",
+        "amount": "876.15"
+      },
+      {
+        "description": "Lunch platter, 10 people",
+        "quantity": "1",
+        "unit_price": "247.52",
+        "amount": "247.52"
+      },
+      {
+        "description": "Coffee service",
+        "quantity": "1",
+        "unit_price": "165.55",
+        "amount": "165.55"
+      }
+    ]
+  },
+  "printed": {
+    "invoice_number": "HLC-1106",
+    "invoice_date": "19.03.2026",
+    "due_date": "18.04.2026",
+    "subtotal": "EUR 1,289.22",
+    "tax_amount": "EUR 116.03",
+    "total": "EUR 1,405.25"
+  },
+  "degrade": {
+    "angle": 0.69,
+    "blur": 0.81,
+    "noise": 8.4,
+    "jpeg": 46,
+    "shadow": 0.12,
+    "dpi": 200
+  }
+}

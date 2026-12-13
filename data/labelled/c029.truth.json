@@ -1,0 +1,69 @@
+{
+  "case_id": "c029",
+  "file": "c029.pdf",
+  "category": "clean",
+  "layout": "boxed",
+  "date_format": "iso",
+  "description": "clean digital invoice",
+  "expected": {
+    "status": "auto_approved",
+    "reasons": []
+  },
+  "fields": {
+    "document_type": "invoice",
+    "vendor_name": "Kestrel Electrical Supplies Ltd",
+    "vendor_tax_id": "ZZ800900100",
+    "vendor_address": "9 Template Close, Voltham",
+    "customer_name": "Sample Buyer Ltd",
+    "customer_tax_id": "ZZ900800700",
+    "invoice_number": "KES-00028",
+    "po_number": null,
+    "invoice_date": "2026-11-12",
+    "due_date": "2026-11-26",
+    "currency": "USD",
+    "subtotal": "3732.84",
+    "tax_amount": "261.30",
+    "total": "3994.14",
+    "tax_breakdown": [
+      {
+        "rate_percent": "7",
+        "base": "3732.84",
+        "amount": "261.30"
+      }
+    ],
+    "line_items": [
+      {
+        "description": "Socket outlet, double",
+        "quantity": "2",
+        "unit_price": "276.70",
+        "amount": "553.40"
+      },
+      {
+        "description": "LED panel 60x60",
+        "quantity": "7",
+        "unit_price": "223.16",
+        "amount": "1562.12"
+      },
+      {
+        "description": "Cable, 3 core, 50 m",
+        "quantity": "10",
+        "unit_price": "111.20",
+        "amount": "1112.00"
+      },
+      {
+        "description": "Socket outlet, double",
+        "quantity": "12",
+        "unit_price": "42.11",
+        "amount": "505.32"
+      }
+    ]
+  },
+  "printed": {
+    "invoice_number": "KES-00028",
+    "invoice_date": "2026-11-12",
+    "due_date": "2026-11-26",
+    "subtotal": "USD 3,732.84",
+    "tax_amount": "USD 261.30",
+    "total": "USD 3,994.14"
+  }
+}

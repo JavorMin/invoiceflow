@@ -1,0 +1,51 @@
+{
+  "case_id": "c038",
+  "file": "c038.pdf",
+  "category": "clean",
+  "layout": "modern",
+  "date_format": "iso",
+  "description": "clean digital invoice",
+  "expected": {
+    "status": "auto_approved",
+    "reasons": []
+  },
+  "fields": {
+    "document_type": "invoice",
+    "vendor_name": "Bluepeak Logistics GmbH",
+    "vendor_tax_id": "ZZ200300400",
+    "vendor_address": "4 Sample Allee, Exampleburg",
+    "customer_name": "Sample Buyer Ltd",
+    "customer_tax_id": "ZZ900800700",
+    "invoice_number": "BLP-2026-6355",
+    "po_number": null,
+    "invoice_date": "2026-01-23",
+    "due_date": "2026-02-22",
+    "currency": "EUR",
+    "subtotal": "229.86",
+    "tax_amount": "11.49",
+    "total": "241.35",
+    "tax_breakdown": [
+      {
+        "rate_percent": "5",
+        "base": "229.86",
+        "amount": "11.49"
+      }
+    ],
+    "line_items": [
+      {
+        "description": "Express courier run",
+        "quantity": "9",
+        "unit_price": "25.54",
+        "amount": "229.86"
+      }
+    ]
+  },
+  "printed": {
+    "invoice_number": "BLP-2026-6355",
+    "invoice_date": "2026-01-23",
+    "due_date": "2026-02-22",
+    "subtotal": "229.86 EUR",
+    "tax_amount": "11.49 EUR",
+    "total": "241.35 EUR"
+  }
+}

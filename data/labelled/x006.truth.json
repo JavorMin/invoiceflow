@@ -1,0 +1,19 @@
+{
+  "case_id": "x006",
+  "file": "x006.pdf",
+  "category": "adversarial",
+  "layout": "delivery_note",
+  "date_format": "dmy_text",
+  "description": "a delivery note, not an invoice",
+  "expected": {
+    "status": "rejected",
+    "reasons": [
+      "V16"
+    ]
+  },
+  "fields": {
+    "document_type": "not_an_invoice",
+    "vendor_name": "Bluepeak Logistics GmbH"
+  },
+  "printed": {}
+}

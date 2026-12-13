@@ -1,0 +1,63 @@
+{
+  "case_id": "c032",
+  "file": "c032.pdf",
+  "category": "clean",
+  "layout": "modern",
+  "date_format": "iso",
+  "description": "clean digital invoice",
+  "expected": {
+    "status": "auto_approved",
+    "reasons": []
+  },
+  "fields": {
+    "document_type": "invoice",
+    "vendor_name": "Ironclad IT Solutions Inc",
+    "vendor_tax_id": "ZZ600700800",
+    "vendor_address": "77 Example Parkway, Codeville",
+    "customer_name": "Sample Buyer Ltd",
+    "customer_tax_id": "ZZ900800700",
+    "invoice_number": "IIT-8319",
+    "po_number": null,
+    "invoice_date": "2026-02-01",
+    "due_date": "2026-02-15",
+    "currency": "USD",
+    "subtotal": "5699.03",
+    "tax_amount": "341.94",
+    "total": "6040.97",
+    "tax_breakdown": [
+      {
+        "rate_percent": "6",
+        "base": "5699.03",
+        "amount": "341.94"
+      }
+    ],
+    "line_items": [
+      {
+        "description": "Network switch, 24 port",
+        "quantity": "6",
+        "unit_price": "161.20",
+        "amount": "967.20"
+      },
+      {
+        "description": "Backup service, monthly",
+        "quantity": "11",
+        "unit_price": "293.63",
+        "amount": "3229.93"
+      },
+      {
+        "description": "Backup service, monthly",
+        "quantity": "10",
+        "unit_price": "150.19",
+        "amount": "1501.90"
+      }
+    ]
+  },
+  "printed": {
+    "invoice_number": "IIT-8319",
+    "invoice_date": "2026-02-01",
+    "due_date": "2026-02-15",
+    "subtotal": "5,699.03 USD",
+    "tax_amount": "341.94 USD",
+    "total": "6,040.97 USD"
+  }
+}

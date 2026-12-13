@@ -1,0 +1,63 @@
+{
+  "case_id": "c044",
+  "file": "c044.pdf",
+  "category": "clean",
+  "layout": "modern",
+  "date_format": "iso",
+  "description": "clean digital invoice",
+  "expected": {
+    "status": "auto_approved",
+    "reasons": []
+  },
+  "fields": {
+    "document_type": "invoice",
+    "vendor_name": "Greenfield Facility Services LLC",
+    "vendor_tax_id": "ZZ400500600",
+    "vendor_address": "220 Dummy Avenue, Placeville",
+    "customer_name": "Sample Buyer Ltd",
+    "customer_tax_id": "ZZ900800700",
+    "invoice_number": "GFS-00297",
+    "po_number": null,
+    "invoice_date": "2026-10-09",
+    "due_date": "2026-10-23",
+    "currency": "USD",
+    "subtotal": "2376.76",
+    "tax_amount": "142.61",
+    "total": "2519.37",
+    "tax_breakdown": [
+      {
+        "rate_percent": "6",
+        "base": "2376.76",
+        "amount": "142.61"
+      }
+    ],
+    "line_items": [
+      {
+        "description": "Window cleaning",
+        "quantity": "1",
+        "unit_price": "27.18",
+        "amount": "27.18"
+      },
+      {
+        "description": "Office cleaning, monthly",
+        "quantity": "10",
+        "unit_price": "149.07",
+        "amount": "1490.70"
+      },
+      {
+        "description": "Window cleaning",
+        "quantity": "11",
+        "unit_price": "78.08",
+        "amount": "858.88"
+      }
+    ]
+  },
+  "printed": {
+    "invoice_number": "GFS-00297",
+    "invoice_date": "2026-10-09",
+    "due_date": "2026-10-23",
+    "subtotal": "2,376.76 USD",
+    "tax_amount": "142.61 USD",
+    "total": "2,519.37 USD"
+  }
+}

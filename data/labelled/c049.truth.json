@@ -1,0 +1,74 @@
+{
+  "case_id": "c049",
+  "file": "c049.pdf",
+  "category": "clean",
+  "layout": "classic",
+  "date_format": "dmy_text",
+  "description": "clean digital invoice with two VAT rates",
+  "expected": {
+    "status": "auto_approved",
+    "reasons": []
+  },
+  "fields": {
+    "document_type": "invoice",
+    "vendor_name": "Acme Supplies Ltd",
+    "vendor_tax_id": "ZZ100200300",
+    "vendor_address": "12 Placeholder Road, Sampletown",
+    "customer_name": "Sample Buyer Ltd",
+    "customer_tax_id": "ZZ900800700",
+    "invoice_number": "INV-5662",
+    "po_number": null,
+    "invoice_date": "2026-01-25",
+    "due_date": "2026-02-08",
+    "currency": "EUR",
+    "subtotal": "1796.29",
+    "tax_amount": "315.71",
+    "total": "2112.00",
+    "tax_breakdown": [
+      {
+        "rate_percent": "20",
+        "base": "1505.95",
+        "amount": "301.19"
+      },
+      {
+        "rate_percent": "5",
+        "base": "290.34",
+        "amount": "14.52"
+      }
+    ],
+    "line_items": [
+      {
+        "description": "Desk organiser set",
+        "quantity": "10",
+        "unit_price": "123.27",
+        "amount": "1232.70"
+      },
+      {
+        "description": "Archive boxes, pack of 10",
+        "quantity": "2",
+        "unit_price": "136.31",
+        "amount": "272.62"
+      },
+      {
+        "description": "Desk organiser set",
+        "quantity": "5",
+        "unit_price": "54.65",
+        "amount": "273.25"
+      },
+      {
+        "description": "Ballpoint pens, pack of 50",
+        "quantity": "2",
+        "unit_price": "8.86",
+        "amount": "17.72"
+      }
+    ]
+  },
+  "printed": {
+    "invoice_number": "INV-5662",
+    "invoice_date": "25 Jan 2026",
+    "due_date": "8 Feb 2026",
+    "subtotal": "\u20ac1,796.29",
+    "tax_amount": "\u20ac315.71",
+    "total": "\u20ac2,112.00"
+  }
+}

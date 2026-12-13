@@ -1,0 +1,69 @@
+{
+  "case_id": "c025",
+  "file": "c025.pdf",
+  "category": "clean",
+  "layout": "classic",
+  "date_format": "iso",
+  "description": "clean digital invoice",
+  "expected": {
+    "status": "auto_approved",
+    "reasons": []
+  },
+  "fields": {
+    "document_type": "invoice",
+    "vendor_name": "Juniper Cleaning Co",
+    "vendor_tax_id": "ZZ700800900",
+    "vendor_address": "15 Specimen Road, Mocktown",
+    "customer_name": "Sample Buyer Ltd",
+    "customer_tax_id": "ZZ900800700",
+    "invoice_number": "JCC-2026-101",
+    "po_number": "PO-19399",
+    "invoice_date": "2026-10-18",
+    "due_date": "2026-11-01",
+    "currency": "USD",
+    "subtotal": "2325.01",
+    "tax_amount": "139.50",
+    "total": "2464.51",
+    "tax_breakdown": [
+      {
+        "rate_percent": "6",
+        "base": "2325.01",
+        "amount": "139.50"
+      }
+    ],
+    "line_items": [
+      {
+        "description": "Deep clean, kitchen",
+        "quantity": "2",
+        "unit_price": "102.73",
+        "amount": "205.46"
+      },
+      {
+        "description": "Sanitary supplies",
+        "quantity": "6",
+        "unit_price": "265.38",
+        "amount": "1592.28"
+      },
+      {
+        "description": "Sanitary supplies",
+        "quantity": "5",
+        "unit_price": "62.66",
+        "amount": "313.30"
+      },
+      {
+        "description": "Deep clean, kitchen",
+        "quantity": "1",
+        "unit_price": "213.97",
+        "amount": "213.97"
+      }
+    ]
+  },
+  "printed": {
+    "invoice_number": "JCC-2026-101",
+    "invoice_date": "2026-10-18",
+    "due_date": "2026-11-01",
+    "subtotal": "$2,325.01",
+    "tax_amount": "$139.50",
+    "total": "$2,464.51"
+  }
+}

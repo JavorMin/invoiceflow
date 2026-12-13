@@ -1,0 +1,77 @@
+{
+  "case_id": "d016",
+  "file": "d016.png",
+  "category": "degraded",
+  "layout": "letter",
+  "date_format": "mdy_text",
+  "description": "degraded scan (png)",
+  "expected": {
+    "status": "auto_approved",
+    "reasons": []
+  },
+  "fields": {
+    "document_type": "invoice",
+    "vendor_name": "Acme Supplies Ltd",
+    "vendor_tax_id": "ZZ100200300",
+    "vendor_address": "12 Placeholder Road, Sampletown",
+    "customer_name": "Sample Buyer Ltd",
+    "customer_tax_id": "ZZ900800700",
+    "invoice_number": "INV-1544",
+    "po_number": null,
+    "invoice_date": "2026-07-04",
+    "due_date": "2026-07-18",
+    "currency": "EUR",
+    "subtotal": "1859.25",
+    "tax_amount": "371.85",
+    "total": "2231.10",
+    "tax_breakdown": [
+      {
+        "rate_percent": "20",
+        "base": "1859.25",
+        "amount": "371.85"
+      }
+    ],
+    "line_items": [
+      {
+        "description": "Archive boxes, pack of 10",
+        "quantity": "3",
+        "unit_price": "232.86",
+        "amount": "698.58"
+      },
+      {
+        "description": "A4 copier paper, box",
+        "quantity": "1",
+        "unit_price": "103.57",
+        "amount": "103.57"
+      },
+      {
+        "description": "A4 copier paper, box",
+        "quantity": "2",
+        "unit_price": "209.99",
+        "amount": "419.98"
+      },
+      {
+        "description": "Ballpoint pens, pack of 50",
+        "quantity": "4",
+        "unit_price": "159.28",
+        "amount": "637.12"
+      }
+    ]
+  },
+  "printed": {
+    "invoice_number": "INV-1544",
+    "invoice_date": "July 4, 2026",
+    "due_date": "July 18, 2026",
+    "subtotal": "\u20ac1,859.25",
+    "tax_amount": "\u20ac371.85",
+    "total": "\u20ac2,231.10"
+  },
+  "degrade": {
+    "angle": -0.31,
+    "blur": 0.36,
+    "noise": 6.5,
+    "jpeg": 75,
+    "shadow": 0.19,
+    "dpi": 200
+  }
+}

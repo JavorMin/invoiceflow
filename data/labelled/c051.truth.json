@@ -1,0 +1,63 @@
+{
+  "case_id": "c051",
+  "file": "c051.pdf",
+  "category": "clean",
+  "layout": "compact",
+  "date_format": "dmy_slash",
+  "description": "clean digital invoice",
+  "expected": {
+    "status": "auto_approved",
+    "reasons": []
+  },
+  "fields": {
+    "document_type": "invoice",
+    "vendor_name": "Kestrel Electrical Supplies Ltd",
+    "vendor_tax_id": "ZZ800900100",
+    "vendor_address": "9 Template Close, Voltham",
+    "customer_name": "Sample Buyer Ltd",
+    "customer_tax_id": "ZZ900800700",
+    "invoice_number": "KES-00316",
+    "po_number": null,
+    "invoice_date": "2026-03-28",
+    "due_date": "2026-04-11",
+    "currency": "USD",
+    "subtotal": "5219.51",
+    "tax_amount": "417.56",
+    "total": "5637.07",
+    "tax_breakdown": [
+      {
+        "rate_percent": "8",
+        "base": "5219.51",
+        "amount": "417.56"
+      }
+    ],
+    "line_items": [
+      {
+        "description": "LED panel 60x60",
+        "quantity": "12",
+        "unit_price": "264.83",
+        "amount": "3177.96"
+      },
+      {
+        "description": "Cable, 3 core, 50 m",
+        "quantity": "6",
+        "unit_price": "291.42",
+        "amount": "1748.52"
+      },
+      {
+        "description": "LED panel 60x60",
+        "quantity": "1",
+        "unit_price": "293.03",
+        "amount": "293.03"
+      }
+    ]
+  },
+  "printed": {
+    "invoice_number": "KES-00316",
+    "invoice_date": "28/03/2026",
+    "due_date": "11/04/2026",
+    "subtotal": "5,219.51",
+    "tax_amount": "417.56",
+    "total": "5,637.07"
+  }
+}

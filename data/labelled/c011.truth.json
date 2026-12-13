@@ -1,0 +1,69 @@
+{
+  "case_id": "c011",
+  "file": "c011.pdf",
+  "category": "clean",
+  "layout": "boxed",
+  "date_format": "dmy_dot",
+  "description": "clean digital invoice",
+  "expected": {
+    "status": "auto_approved",
+    "reasons": []
+  },
+  "fields": {
+    "document_type": "invoice",
+    "vendor_name": "Cobalt Print & Paper Ltd",
+    "vendor_tax_id": "ZZ300400500",
+    "vendor_address": "8 Mock Lane, Testford",
+    "customer_name": "Sample Buyer Ltd",
+    "customer_tax_id": "ZZ900800700",
+    "invoice_number": "CPP/26/3717",
+    "po_number": null,
+    "invoice_date": "2026-04-20",
+    "due_date": "2026-05-20",
+    "currency": "USD",
+    "subtotal": "2862.66",
+    "tax_amount": "171.76",
+    "total": "3034.42",
+    "tax_breakdown": [
+      {
+        "rate_percent": "6",
+        "base": "2862.66",
+        "amount": "171.76"
+      }
+    ],
+    "line_items": [
+      {
+        "description": "Binding service",
+        "quantity": "5",
+        "unit_price": "101.58",
+        "amount": "507.90"
+      },
+      {
+        "description": "Poster A2, matt",
+        "quantity": "8",
+        "unit_price": "244.02",
+        "amount": "1952.16"
+      },
+      {
+        "description": "Business cards, 500",
+        "quantity": "1",
+        "unit_price": "109.08",
+        "amount": "109.08"
+      },
+      {
+        "description": "Binding service",
+        "quantity": "4",
+        "unit_price": "73.38",
+        "amount": "293.52"
+      }
+    ]
+  },
+  "printed": {
+    "invoice_number": "CPP/26/3717",
+    "invoice_date": "20.04.2026",
+    "due_date": "20.05.2026",
+    "subtotal": "USD 2,862.66",
+    "tax_amount": "USD 171.76",
+    "total": "USD 3,034.42"
+  }
+}

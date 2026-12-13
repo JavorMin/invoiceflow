@@ -1,0 +1,20 @@
+# Python / uv
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# secrets
+.env
+
+# runtime data (SQLite, uploaded files, page images); the synthetic set in data/labelled IS tracked
+data/store/
+data/eval_store/
+
+# OCR bake-off environments and model downloads (several GB; recreate with the commands in DECISIONS.md)
+bakeoff/.venv-*/
+bakeoff/.cache/
+
+# web
+web/node_modules/
+web/dist/

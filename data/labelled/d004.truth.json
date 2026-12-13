@@ -1,0 +1,59 @@
+{
+  "case_id": "d004",
+  "file": "d004.png",
+  "category": "degraded",
+  "layout": "letter",
+  "date_format": "mdy_slash",
+  "description": "degraded scan (png)",
+  "expected": {
+    "status": "auto_approved",
+    "reasons": []
+  },
+  "fields": {
+    "document_type": "invoice",
+    "vendor_name": "Greenfield Facility Services LLC",
+    "vendor_tax_id": "ZZ400500600",
+    "vendor_address": "220 Dummy Avenue, Placeville",
+    "customer_name": "Sample Buyer Ltd",
+    "customer_tax_id": "ZZ900800700",
+    "invoice_number": "GFS-00652",
+    "po_number": "PO-83556",
+    "invoice_date": "2026-09-20",
+    "due_date": "2026-10-04",
+    "currency": "EUR",
+    "subtotal": "2379.96",
+    "tax_amount": "475.99",
+    "total": "2855.95",
+    "tax_breakdown": [
+      {
+        "rate_percent": "20",
+        "base": "2379.96",
+        "amount": "475.99"
+      }
+    ],
+    "line_items": [
+      {
+        "description": "HVAC filter replacement",
+        "quantity": "11",
+        "unit_price": "216.36",
+        "amount": "2379.96"
+      }
+    ]
+  },
+  "printed": {
+    "invoice_number": "GFS-00652",
+    "invoice_date": "09/20/2026",
+    "due_date": "10/04/2026",
+    "subtotal": "\u20ac2,379.96",
+    "tax_amount": "\u20ac475.99",
+    "total": "\u20ac2,855.95"
+  },
+  "degrade": {
+    "angle": -0.12,
+    "blur": 0.7,
+    "noise": 5.2,
+    "jpeg": 61,
+    "shadow": 0.2,
+    "dpi": 200
+  }
+}

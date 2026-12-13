@@ -1,0 +1,69 @@
+{
+  "case_id": "c052",
+  "file": "c052.pdf",
+  "category": "clean",
+  "layout": "letter",
+  "date_format": "mdy_slash",
+  "description": "clean digital invoice",
+  "expected": {
+    "status": "auto_approved",
+    "reasons": []
+  },
+  "fields": {
+    "document_type": "invoice",
+    "vendor_name": "Cobalt Print & Paper Ltd",
+    "vendor_tax_id": "ZZ300400500",
+    "vendor_address": "8 Mock Lane, Testford",
+    "customer_name": "Sample Buyer Ltd",
+    "customer_tax_id": "ZZ900800700",
+    "invoice_number": "CPP/26/3226",
+    "po_number": "PO-90520",
+    "invoice_date": "2026-06-18",
+    "due_date": "2026-07-02",
+    "currency": "USD",
+    "subtotal": "2798.51",
+    "tax_amount": "195.90",
+    "total": "2994.41",
+    "tax_breakdown": [
+      {
+        "rate_percent": "7",
+        "base": "2798.51",
+        "amount": "195.90"
+      }
+    ],
+    "line_items": [
+      {
+        "description": "Brochure print run, A5",
+        "quantity": "10",
+        "unit_price": "178.95",
+        "amount": "1789.50"
+      },
+      {
+        "description": "Brochure print run, A5",
+        "quantity": "1",
+        "unit_price": "220.25",
+        "amount": "220.25"
+      },
+      {
+        "description": "Brochure print run, A5",
+        "quantity": "3",
+        "unit_price": "205.47",
+        "amount": "616.41"
+      },
+      {
+        "description": "Brochure print run, A5",
+        "quantity": "3",
+        "unit_price": "57.45",
+        "amount": "172.35"
+      }
+    ]
+  },
+  "printed": {
+    "invoice_number": "CPP/26/3226",
+    "invoice_date": "06/18/2026",
+    "due_date": "07/02/2026",
+    "subtotal": "$2,798.51",
+    "tax_amount": "$195.90",
+    "total": "$2,994.41"
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "case_id": "x014",
+  "file": "x014.pdf",
+  "category": "adversarial",
+  "layout": "boxed",
+  "date_format": "dmy_text",
+  "description": "invoice dated in the future",
+  "expected": {
+    "status": "needs_review",
+    "reasons": [
+      "V07"
+    ]
+  },
+  "fields": {
+    "document_type": "invoice",
+    "vendor_name": "Cobalt Print & Paper Ltd",
+    "vendor_tax_id": "ZZ300400500",
+    "vendor_address": "8 Mock Lane, Testford",
+    "customer_name": "Sample Buyer Ltd",
+    "customer_tax_id": "ZZ900800700",
+    "invoice_number": "CPP/26/1674",
+    "po_number": "PO-58702",
+    "invoice_date": "2027-03-18",
+    "due_date": "2027-04-01",
+    "currency": "EUR",
+    "subtotal": "1398.66",
+    "tax_amount": "125.88",
+    "total": "1524.54",
+    "tax_breakdown": [
+      {
+        "rate_percent": "9",
+        "base": "1398.66",
+        "amount": "125.88"
+      }
+    ],
+    "line_items": [
+      {
+        "description": "Poster A2, matt",
+        "quantity": "6",
+        "unit_price": "213.51",
+        "amount": "1281.06"
+      },
+      {
+        "description": "Business cards, 500",
+        "quantity": "10",
+        "unit_price": "11.76",
+        "amount": "117.60"
+      }
+    ]
+  },
+  "printed": {
+    "invoice_number": "CPP/26/1674",
+    "invoice_date": "18 Mar 2027",
+    "due_date": "1 Apr 2027",
+    "subtotal": "EUR 1,398.66",
+    "tax_amount": "EUR 125.88",
+    "total": "EUR 1,524.54"
+  }
+}

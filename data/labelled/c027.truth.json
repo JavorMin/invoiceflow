@@ -1,0 +1,51 @@
+{
+  "case_id": "c027",
+  "file": "c027.pdf",
+  "category": "clean",
+  "layout": "compact",
+  "date_format": "dmy_dot",
+  "description": "clean digital invoice",
+  "expected": {
+    "status": "auto_approved",
+    "reasons": []
+  },
+  "fields": {
+    "document_type": "invoice",
+    "vendor_name": "Juniper Cleaning Co",
+    "vendor_tax_id": "ZZ700800900",
+    "vendor_address": "15 Specimen Road, Mocktown",
+    "customer_name": "Sample Buyer Ltd",
+    "customer_tax_id": "ZZ900800700",
+    "invoice_number": "JCC-2026-011",
+    "po_number": null,
+    "invoice_date": "2026-01-23",
+    "due_date": "2026-02-22",
+    "currency": "EUR",
+    "subtotal": "161.82",
+    "tax_amount": "32.36",
+    "total": "194.18",
+    "tax_breakdown": [
+      {
+        "rate_percent": "20",
+        "base": "161.82",
+        "amount": "32.36"
+      }
+    ],
+    "line_items": [
+      {
+        "description": "Sanitary supplies",
+        "quantity": "2",
+        "unit_price": "80.91",
+        "amount": "161.82"
+      }
+    ]
+  },
+  "printed": {
+    "invoice_number": "JCC-2026-011",
+    "invoice_date": "23.01.2026",
+    "due_date": "22.02.2026",
+    "subtotal": "161.82",
+    "tax_amount": "32.36",
+    "total": "194.18"
+  }
+}

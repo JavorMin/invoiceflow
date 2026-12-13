@@ -1,0 +1,57 @@
+{
+  "case_id": "c010",
+  "file": "c010.pdf",
+  "category": "clean",
+  "layout": "letter",
+  "date_format": "mdy_text",
+  "description": "clean digital invoice",
+  "expected": {
+    "status": "auto_approved",
+    "reasons": []
+  },
+  "fields": {
+    "document_type": "invoice",
+    "vendor_name": "Acme Supplies Ltd",
+    "vendor_tax_id": "ZZ100200300",
+    "vendor_address": "12 Placeholder Road, Sampletown",
+    "customer_name": "Sample Buyer Ltd",
+    "customer_tax_id": "ZZ900800700",
+    "invoice_number": "INV-7389",
+    "po_number": "PO-33764",
+    "invoice_date": "2026-08-09",
+    "due_date": "2026-09-08",
+    "currency": "EUR",
+    "subtotal": "3533.35",
+    "tax_amount": "318.00",
+    "total": "3851.35",
+    "tax_breakdown": [
+      {
+        "rate_percent": "9",
+        "base": "3533.35",
+        "amount": "318.00"
+      }
+    ],
+    "line_items": [
+      {
+        "description": "Toner cartridge, black",
+        "quantity": "7",
+        "unit_price": "198.37",
+        "amount": "1388.59"
+      },
+      {
+        "description": "Archive boxes, pack of 10",
+        "quantity": "12",
+        "unit_price": "178.73",
+        "amount": "2144.76"
+      }
+    ]
+  },
+  "printed": {
+    "invoice_number": "INV-7389",
+    "invoice_date": "August 9, 2026",
+    "due_date": "September 8, 2026",
+    "subtotal": "\u20ac3,533.35",
+    "tax_amount": "\u20ac318.00",
+    "total": "\u20ac3,851.35"
+  }
+}

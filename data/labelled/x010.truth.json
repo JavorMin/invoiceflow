@@ -1,0 +1,65 @@
+{
+  "case_id": "x010",
+  "file": "x010.pdf",
+  "category": "adversarial",
+  "layout": "boxed",
+  "date_format": "iso",
+  "description": "vendor not in the vendor master list",
+  "expected": {
+    "status": "needs_review",
+    "reasons": [
+      "V10"
+    ]
+  },
+  "fields": {
+    "document_type": "invoice",
+    "vendor_name": "Zephyr Placeholder Works Ltd",
+    "vendor_tax_id": "ZZ999000111",
+    "vendor_address": "1 Nowhere Row, Unlisted",
+    "customer_name": "Sample Buyer Ltd",
+    "customer_tax_id": "ZZ900800700",
+    "invoice_number": "ZPW-7983",
+    "po_number": "PO-27411",
+    "invoice_date": "2026-01-11",
+    "due_date": "2026-02-10",
+    "currency": "USD",
+    "subtotal": "3783.68",
+    "tax_amount": "264.86",
+    "total": "4048.54",
+    "tax_breakdown": [
+      {
+        "rate_percent": "7",
+        "base": "3783.68",
+        "amount": "264.86"
+      }
+    ],
+    "line_items": [
+      {
+        "description": "Consulting day",
+        "quantity": "7",
+        "unit_price": "98.83",
+        "amount": "691.81"
+      },
+      {
+        "description": "Travel expenses",
+        "quantity": "10",
+        "unit_price": "110.23",
+        "amount": "1102.30"
+      },
+      {
+        "description": "Consulting day",
+        "quantity": "11",
+        "unit_price": "180.87",
+        "amount": "1989.57"
+      }
+    ]
+  },
+  "printed": {
+    "invoice_number": "ZPW-7983",
+    "invoice_date": "2026-01-11",
+    "due_date": "2026-02-10",
+    "subtotal": "USD 3,783.68",
+    "tax_amount": "USD 264.86",
+    "total": "USD 4,048.54"
+  }
+}

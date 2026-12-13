@@ -1,0 +1,51 @@
+{
+  "case_id": "c012",
+  "file": "c012.pdf",
+  "category": "clean",
+  "layout": "minimal",
+  "date_format": "dmy_text",
+  "description": "clean digital invoice",
+  "expected": {
+    "status": "auto_approved",
+    "reasons": []
+  },
+  "fields": {
+    "document_type": "invoice",
+    "vendor_name": "Kestrel Electrical Supplies Ltd",
+    "vendor_tax_id": "ZZ800900100",
+    "vendor_address": "9 Template Close, Voltham",
+    "customer_name": "Sample Buyer Ltd",
+    "customer_tax_id": "ZZ900800700",
+    "invoice_number": "KES-00044",
+    "po_number": null,
+    "invoice_date": "2026-10-18",
+    "due_date": "2026-11-01",
+    "currency": "USD",
+    "subtotal": "203.50",
+    "tax_amount": "12.21",
+    "total": "215.71",
+    "tax_breakdown": [
+      {
+        "rate_percent": "6",
+        "base": "203.50",
+        "amount": "12.21"
+      }
+    ],
+    "line_items": [
+      {
+        "description": "Cable, 3 core, 50 m",
+        "quantity": "5",
+        "unit_price": "40.70",
+        "amount": "203.50"
+      }
+    ]
+  },
+  "printed": {
+    "invoice_number": "KES-00044",
+    "invoice_date": "18 Oct 2026",
+    "due_date": "1 Nov 2026",
+    "subtotal": "203.50",
+    "tax_amount": "12.21",
+    "total": "215.71"
+  }
+}
